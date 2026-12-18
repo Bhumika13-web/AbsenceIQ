@@ -1,0 +1,79 @@
+MODEL EVALUATION  (all numbers produced by src/train_model.py)
+========================================================================
+
+EXPERIMENT 1 - REAL PUBLIC DATA
+Target: illness (ICD) / medical appointment / unjustified absence.
+Features: month, weekday, season, hours. Employee ID only groups the folds.
+Personal attributes (age, BMI, smoking, drinking, children...) are deliberately unused.
+5-fold cross-validation, grouped by employee.
+
+                          accuracy  precision_macro  recall_macro  f1_macro  f1_weighted
+Baseline (most frequent)     0.552            0.184         0.333     0.237        0.393
+Logistic Regression          0.646            0.546         0.594     0.529        0.672
+Decision Tree                0.551            0.508         0.532     0.453        0.597
+Random Forest                0.657            0.536         0.578     0.533        0.678
+XGBoost (optional)           0.727            0.479         0.501     0.489        0.706
+
+Best by macro F1: Random Forest (baseline accuracy 0.552, baseline macro F1 0.237)
+
+                               precision    recall  f1-score   support
+
+      Diagnosed illness (ICD)       0.67      0.57      0.62       262
+Medical appointment / therapy       0.79      0.74      0.76       364
+          Unjustified absence       0.15      0.42      0.22        33
+
+                     accuracy                           0.66       659
+                    macro avg       0.54      0.58      0.53       659
+                 weighted avg       0.71      0.66      0.68       659
+
+
+EXPERIMENT 2 - SYNTHETIC DEMO DATA
+These scores only show that the pipeline recovers patterns written into the
+data generator. They say NOTHING about accuracy on Tata Motors or any real company.
+Target: 8 leave types (Unapproved / Not Recorded are record statuses, excluded).
+Features: department, weekday, month, duration, prior_spells_90d, prior_days_90d, days_since_last, festival_gap, festival_known
+festival_gap = days to the nearest festival holiday in the official DoPT list (data/india_holidays.csv).
+In the synthetic data, festival leave is ASSUMED to cluster around those dates, so this feature helps
+only because the generator was written that way.
+Excluded to avoid leakage: employee ID, recorded reason, approval status, attendance status.
+Chronological split at 2026-07-21: 1630 train, 411 test spells.
+cv_f1_macro_train = time-ordered cross-validation inside the training period.
+
+                          cv_f1_macro_train  accuracy  precision_macro  recall_macro  f1_macro  f1_weighted
+Baseline (most frequent)              0.054     0.302            0.038         0.125     0.058        0.140
+Logistic Regression                   0.224     0.307            0.281         0.257     0.241        0.340
+Decision Tree                         0.245     0.292            0.315         0.387     0.288        0.297
+Random Forest                         0.257     0.438            0.332         0.360     0.313        0.385
+XGBoost (optional)                    0.272     0.504            0.305         0.314     0.295        0.446
+
+SAVED MODEL: Random Forest
+Why: highest macro F1 in training-period cross-validation among the scikit-learn
+models. Macro F1 treats rare categories as equally important as common ones.
+XGBoost is compared but never saved, to keep it an optional dependency.
+
+                           precision    recall  f1-score   support
+
+Pooja / Festival Vacation       0.45      0.71      0.55        42
+               Sick Leave       0.59      0.11      0.18       122
+             Casual Leave       0.51      0.72      0.60       124
+             Earned Leave       0.47      0.80      0.59        44
+          Emergency Leave       0.15      0.13      0.14        23
+           Personal Leave       0.20      0.22      0.21        37
+             Unpaid Leave       0.00      0.00      0.00         9
+              Other Leave       0.29      0.20      0.24        10
+
+                 accuracy                           0.44       411
+                macro avg       0.33      0.36      0.31       411
+             weighted avg       0.46      0.44      0.39       411
+
+
+Confusion matrix (rows = actual, columns = predicted, numbered in row order):
+                            1   2   3   4  5   6  7  8
+Pooja / Festival Vacation  30   0   6   3  1   1  1  0
+Sick Leave                 16  13  42  25  7  14  3  2
+Casual Leave               10   4  89   0  8  13  0  0
+Earned Leave                4   2   0  35  0   0  1  2
+Emergency Leave             4   1  10   1  3   4  0  0
+Personal Leave              2   2  22   0  1   8  1  1
+Unpaid Leave                1   0   1   7  0   0  0  0
+Other Leave                 0   0   5   3  0   0  0  2

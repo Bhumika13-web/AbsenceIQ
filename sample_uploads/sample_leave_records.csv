@@ -1,0 +1,1145 @@
+Pers.No.,Employee Name,Org Unit,Leave Type,From Date,To Date,Days,Status,Remarks
+DEMO0030,Demo Employee 030,Paint Shop,CL,02/01/2025,02/01/2025,1,Approved,Casual leave application
+DEMO0043,Demo Employee 043,Maintenance,SL,04/01/2025,09/01/2025,5,Approved,Reported unwell
+DEMO0050,Demo Employee 050,Body Shop,Emergency,04/01/2025,04/01/2025,1,Approved,Urgent matter reported
+DEMO0023,Demo Employee 023,Quality,CL,06/01/2025,06/01/2025,1,Approved,Casual leave application
+DEMO0005,Demo Employee 005,Quality,CL,07/01/2025,07/01/2025,1,Approved,Casual leave application
+DEMO0058,Demo Employee 058,Quality,CL,07/01/2025,07/01/2025,1,Approved,Casual leave application
+DEMO0018,Demo Employee 018,Engineering,CL,08/01/2025,08/01/2025,1,Approved,Casual leave application
+DEMO0026,Demo Employee 026,Quality,SL,13/01/2025,13/01/2025,1,Approved,Medical certificate submitted
+DEMO0038,Demo Employee 038,Quality,,14/01/2025,14/01/2025,1,Pending,
+DEMO0040,Demo Employee 040,Logistics,PL,14/01/2025,20/01/2025,6,Approved,Planned annual leave
+DEMO0043,Demo Employee 043,Maintenance,CL,15/01/2025,15/01/2025,1,Approved,Casual leave application
+DEMO0013,Demo Employee 013,Maintenance,Personal,16/01/2025,16/01/2025,1,Approved,Personal work
+DEMO0021,Demo Employee 021,Body Shop,CL,16/01/2025,16/01/2025,1,Approved,Casual leave application
+DEMO0022,Demo Employee 022,Maintenance,Festival Leave,16/01/2025,17/01/2025,2,Approved,Pooja leave request
+DEMO0016,Demo Employee 016,Assembly,Emergency,17/01/2025,17/01/2025,1,Approved,Urgent matter reported
+DEMO0043,Demo Employee 043,Maintenance,CL,17/01/2025,17/01/2025,1,Approved,Casual leave application
+DEMO0005,Demo Employee 005,Quality,CL,18/01/2025,18/01/2025,1,Approved,Casual leave application
+DEMO0056,Demo Employee 056,Maintenance,SL,18/01/2025,18/01/2025,1,Approved,Reported unwell
+DEMO0009,Demo Employee 009,Assembly,CL,20/01/2025,21/01/2025,2,Approved,Casual leave application
+DEMO0020,Demo Employee 020,Body Shop,CL,20/01/2025,20/01/2025,1,Approved,Casual leave application
+DEMO0039,Demo Employee 039,Paint Shop,SL,20/01/2025,20/01/2025,1,Approved,Reported unwell
+DEMO0046,Demo Employee 046,Assembly,SL,20/01/2025,20/01/2025,1,Approved,Medical certificate submitted
+DEMO0003,Demo Employee 003,Body Shop,,21/01/2025,21/01/2025,1,Pending,
+DEMO0018,Demo Employee 018,Engineering,CL,21/01/2025,21/01/2025,1,Approved,Casual leave application
+DEMO0033,Demo Employee 033,Assembly,CL,21/01/2025,21/01/2025,1,Approved,Casual leave application
+DEMO0013,Demo Employee 013,Maintenance,SL,22/01/2025,23/01/2025,2,Approved,Reported unwell
+DEMO0038,Demo Employee 038,Quality,,23/01/2025,24/01/2025,2,Pending,
+DEMO0045,Demo Employee 045,Quality,CL,23/01/2025,24/01/2025,2,Approved,Casual leave application
+DEMO0015,Demo Employee 015,Quality,Special Leave,24/01/2025,24/01/2025,1,Approved,Official or special leave
+DEMO0056,Demo Employee 056,Maintenance,PL,24/01/2025,29/01/2025,5,Approved,Planned annual leave
+DEMO0007,Demo Employee 007,Maintenance,SL,25/01/2025,27/01/2025,2,Approved,Reported unwell
+DEMO0039,Demo Employee 039,Paint Shop,CL,25/01/2025,27/01/2025,2,Approved,Casual leave application
+DEMO0026,Demo Employee 026,Quality,CL,27/01/2025,27/01/2025,1,Approved,Casual leave application
+DEMO0031,Demo Employee 031,Paint Shop,CL,28/01/2025,28/01/2025,1,Approved,Casual leave application
+DEMO0035,Demo Employee 035,Maintenance,,28/01/2025,29/01/2025,2,Pending,
+DEMO0037,Demo Employee 037,Maintenance,PL,28/01/2025,01/02/2025,5,Approved,Planned annual leave
+DEMO0019,Demo Employee 019,Assembly,PL,29/01/2025,03/02/2025,5,Approved,Planned annual leave
+DEMO0020,Demo Employee 020,Body Shop,CL,29/01/2025,29/01/2025,1,Approved,Casual leave application
+DEMO0047,Demo Employee 047,Paint Shop,SL,29/01/2025,03/02/2025,5,Approved,Reported unwell
+DEMO0012,Demo Employee 012,Paint Shop,SL,30/01/2025,31/01/2025,2,Approved,Reported unwell
+DEMO0024,Demo Employee 024,Paint Shop,SL,31/01/2025,01/02/2025,2,Approved,Medical certificate submitted
+DEMO0038,Demo Employee 038,Quality,Personal,31/01/2025,31/01/2025,1,Approved,Personal work
+DEMO0028,Demo Employee 028,Paint Shop,Unauthorised Absence,01/02/2025,01/02/2025,1,Rejected,No approved leave application
+DEMO0030,Demo Employee 030,Paint Shop,SL,01/02/2025,01/02/2025,1,Approved,Reported unwell
+DEMO0040,Demo Employee 040,Logistics,Festival Leave,01/02/2025,03/02/2025,2,Approved,Pooja leave request
+DEMO0043,Demo Employee 043,Maintenance,SL,03/02/2025,03/02/2025,1,Approved,Reported unwell
+DEMO0050,Demo Employee 050,Body Shop,Festival Leave,03/02/2025,06/02/2025,4,Approved,Festival vacation request
+DEMO0051,Demo Employee 051,Quality,CL,03/02/2025,03/02/2025,1,Approved,Casual leave application
+DEMO0052,Demo Employee 052,Engineering,Personal,03/02/2025,03/02/2025,1,Approved,Personal work
+DEMO0051,Demo Employee 051,Quality,PL,04/02/2025,07/02/2025,4,Approved,Planned annual leave
+DEMO0030,Demo Employee 030,Paint Shop,CL,05/02/2025,05/02/2025,1,Approved,Casual leave application
+DEMO0058,Demo Employee 058,Quality,SL,05/02/2025,10/02/2025,5,Approved,Reported unwell
+DEMO0018,Demo Employee 018,Engineering,CL,06/02/2025,06/02/2025,1,Approved,Casual leave application
+DEMO0047,Demo Employee 047,Paint Shop,CL,06/02/2025,06/02/2025,1,Approved,Casual leave application
+DEMO0052,Demo Employee 052,Engineering,PL,07/02/2025,11/02/2025,4,Approved,Planned annual leave
+DEMO0003,Demo Employee 003,Body Shop,SL,08/02/2025,08/02/2025,1,Approved,Reported unwell
+DEMO0014,Demo Employee 014,Paint Shop,SL,08/02/2025,13/02/2025,5,Approved,Medical certificate submitted
+DEMO0022,Demo Employee 022,Maintenance,SL,08/02/2025,08/02/2025,1,Approved,Medical certificate submitted
+DEMO0034,Demo Employee 034,Assembly,SL,08/02/2025,10/02/2025,2,Approved,Reported unwell
+DEMO0045,Demo Employee 045,Quality,SL,08/02/2025,08/02/2025,1,Approved,Reported unwell
+DEMO0051,Demo Employee 051,Quality,SL,08/02/2025,13/02/2025,5,Approved,Reported unwell
+DEMO0039,Demo Employee 039,Paint Shop,CL,10/02/2025,10/02/2025,1,Approved,Casual leave application
+DEMO0044,Demo Employee 044,Body Shop,CL,10/02/2025,10/02/2025,1,Approved,Casual leave application
+DEMO0016,Demo Employee 016,Assembly,SL,11/02/2025,12/02/2025,2,Approved,Medical certificate submitted
+DEMO0017,Demo Employee 017,Assembly,Personal,11/02/2025,11/02/2025,1,Approved,Personal work
+DEMO0045,Demo Employee 045,Quality,Emergency,11/02/2025,12/02/2025,2,Approved,Urgent matter reported
+DEMO0050,Demo Employee 050,Body Shop,Unauthorised Absence,11/02/2025,11/02/2025,1,Rejected,No approved leave application
+DEMO0018,Demo Employee 018,Engineering,CL,12/02/2025,13/02/2025,2,Approved,Casual leave application
+DEMO0055,Demo Employee 055,Body Shop,CL,13/02/2025,13/02/2025,1,Approved,Casual leave application
+DEMO0010,Demo Employee 010,Body Shop,,15/02/2025,15/02/2025,1,Pending,
+DEMO0012,Demo Employee 012,Paint Shop,CL,15/02/2025,17/02/2025,2,Approved,Casual leave application
+DEMO0030,Demo Employee 030,Paint Shop,Special Leave,15/02/2025,15/02/2025,1,Approved,Official or special leave
+DEMO0009,Demo Employee 009,Assembly,CL,17/02/2025,17/02/2025,1,Approved,Casual leave application
+DEMO0046,Demo Employee 046,Assembly,Festival Leave,17/02/2025,18/02/2025,2,Approved,Pooja leave request
+DEMO0030,Demo Employee 030,Paint Shop,SL,19/02/2025,19/02/2025,1,Approved,Reported unwell
+DEMO0059,Demo Employee 059,Assembly,CL,19/02/2025,20/02/2025,2,Approved,Casual leave application
+DEMO0033,Demo Employee 033,Assembly,Festival Leave,20/02/2025,24/02/2025,4,Approved,Pooja leave request
+DEMO0004,Demo Employee 004,Body Shop,Festival Leave,21/02/2025,25/02/2025,4,Approved,Pooja leave request
+DEMO0028,Demo Employee 028,Paint Shop,SL,21/02/2025,21/02/2025,1,Approved,Reported unwell
+DEMO0031,Demo Employee 031,Paint Shop,SL,21/02/2025,24/02/2025,3,Approved,Reported unwell
+DEMO0013,Demo Employee 013,Maintenance,SL,22/02/2025,22/02/2025,1,Approved,Medical certificate submitted
+DEMO0010,Demo Employee 010,Body Shop,Festival Leave,24/02/2025,27/02/2025,4,Approved,Pooja leave request
+DEMO0008,Demo Employee 008,Body Shop,SL,25/02/2025,26/02/2025,2,Approved,Medical certificate submitted
+DEMO0053,Demo Employee 053,Assembly,SL,25/02/2025,01/03/2025,5,Approved,Reported unwell
+DEMO0054,Demo Employee 054,Logistics,,25/02/2025,26/02/2025,2,Pending,
+DEMO0055,Demo Employee 055,Body Shop,Unauthorised Absence,25/02/2025,25/02/2025,1,Rejected,No approved leave application
+DEMO0012,Demo Employee 012,Paint Shop,SL,27/02/2025,28/02/2025,2,Approved,Medical certificate submitted
+DEMO0022,Demo Employee 022,Maintenance,SL,27/02/2025,27/02/2025,1,Approved,Medical certificate submitted
+DEMO0028,Demo Employee 028,Paint Shop,Special Leave,27/02/2025,04/03/2025,5,Approved,Official or special leave
+DEMO0041,Demo Employee 041,Assembly,SL,27/02/2025,27/02/2025,1,Approved,Reported unwell
+DEMO0044,Demo Employee 044,Body Shop,Festival Leave,27/02/2025,28/02/2025,2,Approved,Festival vacation request
+DEMO0045,Demo Employee 045,Quality,,27/02/2025,27/02/2025,1,Pending,
+DEMO0001,Demo Employee 001,Logistics,Festival Leave,28/02/2025,03/03/2025,3,Approved,Pooja leave request
+DEMO0004,Demo Employee 004,Body Shop,Special Leave,28/02/2025,01/03/2025,2,Approved,Official or special leave
+DEMO0043,Demo Employee 043,Maintenance,Personal,28/02/2025,28/02/2025,1,Approved,Personal work
+DEMO0054,Demo Employee 054,Logistics,Personal,28/02/2025,28/02/2025,1,Approved,Personal work
+DEMO0002,Demo Employee 002,Assembly,Festival Leave,01/03/2025,05/03/2025,4,Approved,Pooja leave request
+DEMO0011,Demo Employee 011,Assembly,SL,01/03/2025,01/03/2025,1,Approved,Medical certificate submitted
+DEMO0019,Demo Employee 019,Assembly,CL,01/03/2025,01/03/2025,1,Approved,Casual leave application
+DEMO0052,Demo Employee 052,Engineering,CL,01/03/2025,01/03/2025,1,Approved,Casual leave application
+DEMO0030,Demo Employee 030,Paint Shop,CL,03/03/2025,04/03/2025,2,Approved,Casual leave application
+DEMO0056,Demo Employee 056,Maintenance,Emergency,03/03/2025,05/03/2025,3,Approved,Urgent matter reported
+DEMO0042,Demo Employee 042,Quality,CL,04/03/2025,04/03/2025,1,Approved,Casual leave application
+DEMO0039,Demo Employee 039,Paint Shop,CL,06/03/2025,07/03/2025,2,Approved,Casual leave application
+DEMO0007,Demo Employee 007,Maintenance,,08/03/2025,08/03/2025,1,Pending,
+DEMO0030,Demo Employee 030,Paint Shop,Personal,10/03/2025,10/03/2025,1,Approved,Personal work
+DEMO0034,Demo Employee 034,Assembly,SL,10/03/2025,10/03/2025,1,Approved,Reported unwell
+DEMO0006,Demo Employee 006,Maintenance,Festival Leave,11/03/2025,12/03/2025,2,Approved,Festival vacation request
+DEMO0039,Demo Employee 039,Paint Shop,Festival Leave,11/03/2025,13/03/2025,3,Approved,Festival vacation request
+DEMO0048,Demo Employee 048,Maintenance,Unauthorised Absence,11/03/2025,11/03/2025,1,Rejected,No approved leave application
+DEMO0052,Demo Employee 052,Engineering,Festival Leave,11/03/2025,14/03/2025,4,Approved,Pooja leave request
+DEMO0055,Demo Employee 055,Body Shop,Unauthorised Absence,11/03/2025,11/03/2025,1,Rejected,No approved leave application
+DEMO0057,Demo Employee 057,Quality,Festival Leave,13/03/2025,17/03/2025,4,Approved,Pooja leave request
+DEMO0009,Demo Employee 009,Assembly,SL,14/03/2025,17/03/2025,3,Approved,Reported unwell
+DEMO0012,Demo Employee 012,Paint Shop,Festival Leave,14/03/2025,14/03/2025,1,Approved,Festival vacation request
+DEMO0039,Demo Employee 039,Paint Shop,SL,14/03/2025,19/03/2025,5,Approved,Reported unwell
+DEMO0053,Demo Employee 053,Assembly,Festival Leave,14/03/2025,17/03/2025,3,Approved,Festival vacation request
+DEMO0059,Demo Employee 059,Assembly,Festival Leave,14/03/2025,18/03/2025,4,Approved,Festival vacation request
+DEMO0012,Demo Employee 012,Paint Shop,SL,15/03/2025,15/03/2025,1,Approved,Medical certificate submitted
+DEMO0024,Demo Employee 024,Paint Shop,CL,17/03/2025,17/03/2025,1,Approved,Casual leave application
+DEMO0037,Demo Employee 037,Maintenance,CL,17/03/2025,17/03/2025,1,Approved,Casual leave application
+DEMO0041,Demo Employee 041,Assembly,Festival Leave,17/03/2025,18/03/2025,2,Approved,Pooja leave request
+DEMO0035,Demo Employee 035,Maintenance,CL,18/03/2025,19/03/2025,2,Approved,Casual leave application
+DEMO0033,Demo Employee 033,Assembly,SL,19/03/2025,20/03/2025,2,Approved,Reported unwell
+DEMO0041,Demo Employee 041,Assembly,SL,19/03/2025,19/03/2025,1,Approved,Reported unwell
+DEMO0031,Demo Employee 031,Paint Shop,SL,20/03/2025,20/03/2025,1,Approved,Medical certificate submitted
+DEMO0032,Demo Employee 032,Maintenance,CL,20/03/2025,20/03/2025,1,Approved,Casual leave application
+DEMO0039,Demo Employee 039,Paint Shop,SL,20/03/2025,21/03/2025,2,Approved,Reported unwell
+DEMO0044,Demo Employee 044,Body Shop,SL,22/03/2025,22/03/2025,1,Approved,Medical certificate submitted
+DEMO0023,Demo Employee 023,Quality,SL,24/03/2025,28/03/2025,5,Approved,Medical certificate submitted
+DEMO0057,Demo Employee 057,Quality,CL,24/03/2025,24/03/2025,1,Approved,Casual leave application
+DEMO0011,Demo Employee 011,Assembly,Personal,25/03/2025,26/03/2025,2,Approved,Personal work
+DEMO0008,Demo Employee 008,Body Shop,Personal,27/03/2025,27/03/2025,1,Approved,Personal work
+DEMO0041,Demo Employee 041,Assembly,Special Leave,27/03/2025,28/03/2025,2,Approved,Official or special leave
+DEMO0028,Demo Employee 028,Paint Shop,CL,28/03/2025,29/03/2025,2,Approved,Casual leave application
+DEMO0010,Demo Employee 010,Body Shop,Festival Leave,29/03/2025,29/03/2025,1,Approved,Pooja leave request
+DEMO0056,Demo Employee 056,Maintenance,SL,29/03/2025,29/03/2025,1,Approved,Medical certificate submitted
+DEMO0038,Demo Employee 038,Quality,CL,31/03/2025,31/03/2025,1,Approved,Casual leave application
+DEMO0023,Demo Employee 023,Quality,PL,01/04/2025,04/04/2025,4,Approved,Planned annual leave
+DEMO0026,Demo Employee 026,Quality,PL,01/04/2025,03/04/2025,3,Approved,Planned annual leave
+DEMO0043,Demo Employee 043,Maintenance,CL,01/04/2025,01/04/2025,1,Approved,Casual leave application
+DEMO0051,Demo Employee 051,Quality,PL,01/04/2025,04/04/2025,4,Approved,Planned annual leave
+DEMO0012,Demo Employee 012,Paint Shop,CL,02/04/2025,02/04/2025,1,Approved,Casual leave application
+DEMO0030,Demo Employee 030,Paint Shop,CL,02/04/2025,02/04/2025,1,Approved,Casual leave application
+DEMO0042,Demo Employee 042,Quality,,02/04/2025,02/04/2025,1,Pending,
+DEMO0043,Demo Employee 043,Maintenance,Festival Leave,02/04/2025,02/04/2025,1,Approved,Pooja leave request
+DEMO0050,Demo Employee 050,Body Shop,Festival Leave,02/04/2025,03/04/2025,2,Approved,Pooja leave request
+DEMO0011,Demo Employee 011,Assembly,Festival Leave,03/04/2025,07/04/2025,4,Approved,Pooja leave request
+DEMO0019,Demo Employee 019,Assembly,Unauthorised Absence,03/04/2025,03/04/2025,1,Rejected,No approved leave application
+DEMO0025,Demo Employee 025,Quality,CL,04/04/2025,04/04/2025,1,Approved,Casual leave application
+DEMO0016,Demo Employee 016,Assembly,CL,05/04/2025,07/04/2025,2,Approved,Casual leave application
+DEMO0008,Demo Employee 008,Body Shop,PL,07/04/2025,12/04/2025,6,Approved,Planned annual leave
+DEMO0028,Demo Employee 028,Paint Shop,CL,07/04/2025,07/04/2025,1,Approved,Casual leave application
+DEMO0025,Demo Employee 025,Quality,Festival Leave,08/04/2025,11/04/2025,4,Approved,Festival vacation request
+DEMO0027,Demo Employee 027,Assembly,,08/04/2025,08/04/2025,1,Pending,
+DEMO0036,Demo Employee 036,Paint Shop,SL,08/04/2025,08/04/2025,1,Approved,Reported unwell
+DEMO0044,Demo Employee 044,Body Shop,Special Leave,08/04/2025,18/04/2025,10,Approved,Official or special leave
+DEMO0001,Demo Employee 001,Logistics,CL,09/04/2025,09/04/2025,1,Approved,Casual leave application
+DEMO0009,Demo Employee 009,Assembly,CL,09/04/2025,09/04/2025,1,Approved,Casual leave application
+DEMO0012,Demo Employee 012,Paint Shop,PL,09/04/2025,17/04/2025,8,Approved,Planned annual leave
+DEMO0035,Demo Employee 035,Maintenance,Festival Leave,09/04/2025,10/04/2025,2,Approved,Festival vacation request
+DEMO0041,Demo Employee 041,Assembly,SL,09/04/2025,10/04/2025,2,Approved,Reported unwell
+DEMO0046,Demo Employee 046,Assembly,Unauthorised Absence,09/04/2025,09/04/2025,1,Rejected,No approved leave application
+DEMO0058,Demo Employee 058,Quality,CL,09/04/2025,09/04/2025,1,Approved,Casual leave application
+DEMO0018,Demo Employee 018,Engineering,Festival Leave,10/04/2025,11/04/2025,2,Approved,Pooja leave request
+DEMO0057,Demo Employee 057,Quality,CL,10/04/2025,10/04/2025,1,Approved,Casual leave application
+DEMO0016,Demo Employee 016,Assembly,Special Leave,11/04/2025,16/04/2025,5,Approved,Official or special leave
+DEMO0042,Demo Employee 042,Quality,Festival Leave,11/04/2025,11/04/2025,1,Approved,Pooja leave request
+DEMO0041,Demo Employee 041,Assembly,PL,12/04/2025,17/04/2025,5,Approved,Planned annual leave
+DEMO0048,Demo Employee 048,Maintenance,SL,12/04/2025,17/04/2025,5,Approved,Medical certificate submitted
+DEMO0049,Demo Employee 049,Quality,CL,14/04/2025,14/04/2025,1,Approved,Casual leave application
+DEMO0002,Demo Employee 002,Assembly,CL,15/04/2025,15/04/2025,1,Approved,Casual leave application
+DEMO0026,Demo Employee 026,Quality,SL,15/04/2025,16/04/2025,2,Approved,Reported unwell
+DEMO0033,Demo Employee 033,Assembly,Personal,15/04/2025,16/04/2025,2,Approved,Personal work
+DEMO0042,Demo Employee 042,Quality,CL,15/04/2025,16/04/2025,2,Approved,Casual leave application
+DEMO0028,Demo Employee 028,Paint Shop,PL,16/04/2025,22/04/2025,6,Approved,Planned annual leave
+DEMO0058,Demo Employee 058,Quality,Special Leave,16/04/2025,16/04/2025,1,Approved,Official or special leave
+DEMO0059,Demo Employee 059,Assembly,CL,16/04/2025,16/04/2025,1,Approved,Casual leave application
+DEMO0006,Demo Employee 006,Maintenance,SL,18/04/2025,19/04/2025,2,Approved,Medical certificate submitted
+DEMO0030,Demo Employee 030,Paint Shop,PL,18/04/2025,22/04/2025,4,Approved,Planned annual leave
+DEMO0011,Demo Employee 011,Assembly,CL,21/04/2025,22/04/2025,2,Approved,Casual leave application
+DEMO0023,Demo Employee 023,Quality,Personal,21/04/2025,21/04/2025,1,Approved,Personal work
+DEMO0040,Demo Employee 040,Logistics,PL,21/04/2025,29/04/2025,8,Approved,Planned annual leave
+DEMO0017,Demo Employee 017,Assembly,CL,23/04/2025,23/04/2025,1,Approved,Casual leave application
+DEMO0046,Demo Employee 046,Assembly,SL,26/04/2025,28/04/2025,2,Approved,Medical certificate submitted
+DEMO0015,Demo Employee 015,Quality,CL,29/04/2025,29/04/2025,1,Approved,Casual leave application
+DEMO0018,Demo Employee 018,Engineering,CL,29/04/2025,29/04/2025,1,Approved,Casual leave application
+DEMO0015,Demo Employee 015,Quality,Unauthorised Absence,30/04/2025,30/04/2025,1,Rejected,No approved leave application
+DEMO0018,Demo Employee 018,Engineering,SL,30/04/2025,02/05/2025,2,Approved,Reported unwell
+DEMO0046,Demo Employee 046,Assembly,LWP,30/04/2025,09/05/2025,8,Approved,Leave without pay request
+DEMO0031,Demo Employee 031,Paint Shop,CL,02/05/2025,02/05/2025,1,Approved,Casual leave application
+DEMO0004,Demo Employee 004,Body Shop,PL,03/05/2025,14/05/2025,10,Approved,Planned annual leave
+DEMO0010,Demo Employee 010,Body Shop,Emergency,03/05/2025,03/05/2025,1,Approved,Urgent matter reported
+DEMO0030,Demo Employee 030,Paint Shop,SL,03/05/2025,06/05/2025,3,Approved,Medical certificate submitted
+DEMO0050,Demo Employee 050,Body Shop,,03/05/2025,05/05/2025,2,Pending,
+DEMO0052,Demo Employee 052,Engineering,PL,03/05/2025,14/05/2025,10,Approved,Planned annual leave
+DEMO0013,Demo Employee 013,Maintenance,PL,05/05/2025,15/05/2025,10,Approved,Planned annual leave
+DEMO0034,Demo Employee 034,Assembly,SL,05/05/2025,06/05/2025,2,Approved,Medical certificate submitted
+DEMO0018,Demo Employee 018,Engineering,Festival Leave,07/05/2025,08/05/2025,2,Approved,Festival vacation request
+DEMO0016,Demo Employee 016,Assembly,CL,09/05/2025,09/05/2025,1,Approved,Casual leave application
+DEMO0048,Demo Employee 048,Maintenance,Special Leave,09/05/2025,14/05/2025,5,Approved,Official or special leave
+DEMO0050,Demo Employee 050,Body Shop,Festival Leave,09/05/2025,12/05/2025,3,Approved,Festival vacation request
+DEMO0008,Demo Employee 008,Body Shop,Festival Leave,10/05/2025,12/05/2025,2,Approved,Pooja leave request
+DEMO0030,Demo Employee 030,Paint Shop,Festival Leave,10/05/2025,12/05/2025,2,Approved,Festival vacation request
+DEMO0044,Demo Employee 044,Body Shop,Festival Leave,12/05/2025,13/05/2025,2,Approved,Pooja leave request
+DEMO0059,Demo Employee 059,Assembly,CL,12/05/2025,12/05/2025,1,Approved,Casual leave application
+DEMO0007,Demo Employee 007,Maintenance,PL,14/05/2025,22/05/2025,8,Approved,Planned annual leave
+DEMO0011,Demo Employee 011,Assembly,SL,14/05/2025,14/05/2025,1,Approved,Reported unwell
+DEMO0043,Demo Employee 043,Maintenance,Personal,14/05/2025,14/05/2025,1,Approved,Personal work
+DEMO0017,Demo Employee 017,Assembly,CL,15/05/2025,15/05/2025,1,Approved,Casual leave application
+DEMO0033,Demo Employee 033,Assembly,SL,15/05/2025,15/05/2025,1,Approved,Medical certificate submitted
+DEMO0036,Demo Employee 036,Paint Shop,SL,15/05/2025,15/05/2025,1,Approved,Medical certificate submitted
+DEMO0015,Demo Employee 015,Quality,Emergency,16/05/2025,19/05/2025,3,Approved,Urgent matter reported
+DEMO0027,Demo Employee 027,Assembly,SL,16/05/2025,19/05/2025,3,Approved,Reported unwell
+DEMO0041,Demo Employee 041,Assembly,SL,16/05/2025,21/05/2025,5,Approved,Medical certificate submitted
+DEMO0044,Demo Employee 044,Body Shop,Special Leave,17/05/2025,17/05/2025,1,Approved,Official or special leave
+DEMO0046,Demo Employee 046,Assembly,CL,17/05/2025,17/05/2025,1,Approved,Casual leave application
+DEMO0049,Demo Employee 049,Quality,Emergency,17/05/2025,17/05/2025,1,Approved,Urgent matter reported
+DEMO0052,Demo Employee 052,Engineering,CL,19/05/2025,20/05/2025,2,Approved,Casual leave application
+DEMO0056,Demo Employee 056,Maintenance,Unauthorised Absence,19/05/2025,20/05/2025,2,Rejected,No approved leave application
+DEMO0024,Demo Employee 024,Paint Shop,CL,20/05/2025,21/05/2025,2,Approved,Casual leave application
+DEMO0040,Demo Employee 040,Logistics,Personal,20/05/2025,21/05/2025,2,Approved,Personal work
+DEMO0044,Demo Employee 044,Body Shop,Unauthorised Absence,20/05/2025,20/05/2025,1,Rejected,No approved leave application
+DEMO0034,Demo Employee 034,Assembly,SL,21/05/2025,21/05/2025,1,Approved,Reported unwell
+DEMO0004,Demo Employee 004,Body Shop,Emergency,22/05/2025,22/05/2025,1,Approved,Urgent matter reported
+DEMO0010,Demo Employee 010,Body Shop,Personal,23/05/2025,23/05/2025,1,Approved,Personal work
+DEMO0043,Demo Employee 043,Maintenance,SL,23/05/2025,23/05/2025,1,Approved,Reported unwell
+DEMO0035,Demo Employee 035,Maintenance,Unauthorised Absence,24/05/2025,26/05/2025,2,Rejected,No approved leave application
+DEMO0045,Demo Employee 045,Quality,PL,24/05/2025,02/06/2025,8,Approved,Planned annual leave
+DEMO0013,Demo Employee 013,Maintenance,PL,26/05/2025,05/06/2025,10,Approved,Planned annual leave
+DEMO0026,Demo Employee 026,Quality,Emergency,26/05/2025,26/05/2025,1,Approved,Urgent matter reported
+DEMO0036,Demo Employee 036,Paint Shop,SL,27/05/2025,29/05/2025,3,Approved,Medical certificate submitted
+DEMO0051,Demo Employee 051,Quality,PL,27/05/2025,30/05/2025,4,Approved,Planned annual leave
+DEMO0003,Demo Employee 003,Body Shop,SL,28/05/2025,29/05/2025,2,Approved,Reported unwell
+DEMO0030,Demo Employee 030,Paint Shop,PL,31/05/2025,04/06/2025,4,Approved,Planned annual leave
+DEMO0003,Demo Employee 003,Body Shop,PL,02/06/2025,06/06/2025,5,Approved,Planned annual leave
+DEMO0004,Demo Employee 004,Body Shop,SL,02/06/2025,03/06/2025,2,Approved,Reported unwell
+DEMO0041,Demo Employee 041,Assembly,SL,02/06/2025,04/06/2025,3,Approved,Reported unwell
+DEMO0018,Demo Employee 018,Engineering,Festival Leave,04/06/2025,04/06/2025,1,Approved,Festival vacation request
+DEMO0014,Demo Employee 014,Paint Shop,Unauthorised Absence,05/06/2025,06/06/2025,2,Rejected,No approved leave application
+DEMO0023,Demo Employee 023,Quality,Festival Leave,05/06/2025,05/06/2025,1,Approved,Festival vacation request
+DEMO0036,Demo Employee 036,Paint Shop,Unauthorised Absence,05/06/2025,05/06/2025,1,Rejected,No approved leave application
+DEMO0059,Demo Employee 059,Assembly,SL,05/06/2025,07/06/2025,3,Approved,Medical certificate submitted
+DEMO0001,Demo Employee 001,Logistics,CL,07/06/2025,07/06/2025,1,Approved,Casual leave application
+DEMO0008,Demo Employee 008,Body Shop,SL,07/06/2025,09/06/2025,2,Approved,Reported unwell
+DEMO0023,Demo Employee 023,Quality,Festival Leave,07/06/2025,09/06/2025,2,Approved,Pooja leave request
+DEMO0041,Demo Employee 041,Assembly,SL,07/06/2025,09/06/2025,2,Approved,Reported unwell
+DEMO0043,Demo Employee 043,Maintenance,Festival Leave,07/06/2025,09/06/2025,2,Approved,Festival vacation request
+DEMO0034,Demo Employee 034,Assembly,CL,09/06/2025,09/06/2025,1,Approved,Casual leave application
+DEMO0036,Demo Employee 036,Paint Shop,Festival Leave,09/06/2025,09/06/2025,1,Approved,Pooja leave request
+DEMO0039,Demo Employee 039,Paint Shop,CL,09/06/2025,09/06/2025,1,Approved,Casual leave application
+DEMO0046,Demo Employee 046,Assembly,CL,09/06/2025,09/06/2025,1,Approved,Casual leave application
+DEMO0040,Demo Employee 040,Logistics,SL,10/06/2025,11/06/2025,2,Approved,Medical certificate submitted
+DEMO0046,Demo Employee 046,Assembly,CL,10/06/2025,10/06/2025,1,Approved,Casual leave application
+DEMO0003,Demo Employee 003,Body Shop,SL,11/06/2025,13/06/2025,3,Approved,Medical certificate submitted
+DEMO0014,Demo Employee 014,Paint Shop,CL,11/06/2025,11/06/2025,1,Approved,Casual leave application
+DEMO0032,Demo Employee 032,Maintenance,SL,11/06/2025,16/06/2025,5,Approved,Reported unwell
+DEMO0027,Demo Employee 027,Assembly,SL,12/06/2025,14/06/2025,3,Approved,Medical certificate submitted
+DEMO0048,Demo Employee 048,Maintenance,CL,13/06/2025,14/06/2025,2,Approved,Casual leave application
+DEMO0041,Demo Employee 041,Assembly,Emergency,14/06/2025,16/06/2025,2,Approved,Urgent matter reported
+DEMO0014,Demo Employee 014,Paint Shop,Unauthorised Absence,16/06/2025,17/06/2025,2,Rejected,No approved leave application
+DEMO0024,Demo Employee 024,Paint Shop,CL,16/06/2025,16/06/2025,1,Approved,Casual leave application
+DEMO0048,Demo Employee 048,Maintenance,Emergency,18/06/2025,19/06/2025,2,Approved,Urgent matter reported
+DEMO0008,Demo Employee 008,Body Shop,SL,19/06/2025,19/06/2025,1,Approved,Reported unwell
+DEMO0015,Demo Employee 015,Quality,Personal,20/06/2025,20/06/2025,1,Approved,Personal work
+DEMO0029,Demo Employee 029,Human Resources,SL,20/06/2025,20/06/2025,1,Approved,Reported unwell
+DEMO0050,Demo Employee 050,Body Shop,SL,20/06/2025,20/06/2025,1,Approved,Medical certificate submitted
+DEMO0002,Demo Employee 002,Assembly,SL,21/06/2025,23/06/2025,2,Approved,Reported unwell
+DEMO0025,Demo Employee 025,Quality,SL,21/06/2025,24/06/2025,3,Approved,Reported unwell
+DEMO0031,Demo Employee 031,Paint Shop,PL,21/06/2025,25/06/2025,4,Approved,Planned annual leave
+DEMO0044,Demo Employee 044,Body Shop,SL,21/06/2025,23/06/2025,2,Approved,Reported unwell
+DEMO0059,Demo Employee 059,Assembly,CL,21/06/2025,23/06/2025,2,Approved,Casual leave application
+DEMO0004,Demo Employee 004,Body Shop,CL,23/06/2025,23/06/2025,1,Approved,Casual leave application
+DEMO0021,Demo Employee 021,Body Shop,CL,23/06/2025,23/06/2025,1,Approved,Casual leave application
+DEMO0001,Demo Employee 001,Logistics,PL,24/06/2025,28/06/2025,5,Approved,Planned annual leave
+DEMO0028,Demo Employee 028,Paint Shop,Unauthorised Absence,24/06/2025,25/06/2025,2,Rejected,No approved leave application
+DEMO0060,Demo Employee 060,Paint Shop,SL,24/06/2025,28/06/2025,5,Approved,Medical certificate submitted
+DEMO0002,Demo Employee 002,Assembly,SL,25/06/2025,25/06/2025,1,Approved,Reported unwell
+DEMO0029,Demo Employee 029,Human Resources,Special Leave,25/06/2025,30/06/2025,5,Approved,Official or special leave
+DEMO0059,Demo Employee 059,Assembly,SL,26/06/2025,27/06/2025,2,Approved,Medical certificate submitted
+DEMO0015,Demo Employee 015,Quality,CL,27/06/2025,27/06/2025,1,Approved,Casual leave application
+DEMO0027,Demo Employee 027,Assembly,LWP,27/06/2025,02/07/2025,5,Approved,Leave without pay request
+DEMO0014,Demo Employee 014,Paint Shop,Personal,28/06/2025,28/06/2025,1,Approved,Personal work
+DEMO0020,Demo Employee 020,Body Shop,PL,28/06/2025,03/07/2025,5,Approved,Planned annual leave
+DEMO0042,Demo Employee 042,Quality,Unauthorised Absence,28/06/2025,28/06/2025,1,Rejected,No approved leave application
+DEMO0054,Demo Employee 054,Logistics,SL,28/06/2025,28/06/2025,1,Approved,Medical certificate submitted
+DEMO0031,Demo Employee 031,Paint Shop,SL,30/06/2025,04/07/2025,5,Approved,Reported unwell
+DEMO0005,Demo Employee 005,Quality,CL,01/07/2025,01/07/2025,1,Approved,Casual leave application
+DEMO0045,Demo Employee 045,Quality,CL,01/07/2025,01/07/2025,1,Approved,Casual leave application
+DEMO0054,Demo Employee 054,Logistics,Festival Leave,01/07/2025,04/07/2025,4,Approved,Pooja leave request
+DEMO0058,Demo Employee 058,Quality,SL,01/07/2025,02/07/2025,2,Approved,Reported unwell
+DEMO0060,Demo Employee 060,Paint Shop,SL,03/07/2025,04/07/2025,2,Approved,Medical certificate submitted
+DEMO0022,Demo Employee 022,Maintenance,Festival Leave,04/07/2025,07/07/2025,3,Approved,Pooja leave request
+DEMO0030,Demo Employee 030,Paint Shop,CL,04/07/2025,04/07/2025,1,Approved,Casual leave application
+DEMO0034,Demo Employee 034,Assembly,Emergency,04/07/2025,07/07/2025,3,Approved,Urgent matter reported
+DEMO0016,Demo Employee 016,Assembly,CL,05/07/2025,05/07/2025,1,Approved,Casual leave application
+DEMO0055,Demo Employee 055,Body Shop,CL,05/07/2025,05/07/2025,1,Approved,Casual leave application
+DEMO0005,Demo Employee 005,Quality,SL,07/07/2025,09/07/2025,3,Approved,Medical certificate submitted
+DEMO0011,Demo Employee 011,Assembly,Festival Leave,07/07/2025,08/07/2025,2,Approved,Festival vacation request
+DEMO0030,Demo Employee 030,Paint Shop,Festival Leave,07/07/2025,08/07/2025,2,Approved,Festival vacation request
+DEMO0017,Demo Employee 017,Assembly,CL,08/07/2025,09/07/2025,2,Approved,Casual leave application
+DEMO0058,Demo Employee 058,Quality,Personal,08/07/2025,09/07/2025,2,Approved,Personal work
+DEMO0026,Demo Employee 026,Quality,Emergency,09/07/2025,10/07/2025,2,Approved,Urgent matter reported
+DEMO0037,Demo Employee 037,Maintenance,,09/07/2025,09/07/2025,1,Pending,
+DEMO0010,Demo Employee 010,Body Shop,SL,10/07/2025,10/07/2025,1,Approved,Medical certificate submitted
+DEMO0043,Demo Employee 043,Maintenance,CL,10/07/2025,10/07/2025,1,Approved,Casual leave application
+DEMO0037,Demo Employee 037,Maintenance,PL,11/07/2025,19/07/2025,8,Approved,Planned annual leave
+DEMO0016,Demo Employee 016,Assembly,PL,12/07/2025,15/07/2025,3,Approved,Planned annual leave
+DEMO0017,Demo Employee 017,Assembly,SL,12/07/2025,17/07/2025,5,Approved,Reported unwell
+DEMO0024,Demo Employee 024,Paint Shop,SL,12/07/2025,12/07/2025,1,Approved,Medical certificate submitted
+DEMO0027,Demo Employee 027,Assembly,LWP,12/07/2025,17/07/2025,5,Approved,Leave without pay request
+DEMO0050,Demo Employee 050,Body Shop,SL,12/07/2025,17/07/2025,5,Approved,Medical certificate submitted
+DEMO0008,Demo Employee 008,Body Shop,CL,14/07/2025,14/07/2025,1,Approved,Casual leave application
+DEMO0020,Demo Employee 020,Body Shop,CL,14/07/2025,15/07/2025,2,Approved,Casual leave application
+DEMO0059,Demo Employee 059,Assembly,CL,14/07/2025,14/07/2025,1,Approved,Casual leave application
+DEMO0004,Demo Employee 004,Body Shop,CL,15/07/2025,15/07/2025,1,Approved,Casual leave application
+DEMO0008,Demo Employee 008,Body Shop,Personal,15/07/2025,16/07/2025,2,Approved,Personal work
+DEMO0032,Demo Employee 032,Maintenance,SL,15/07/2025,16/07/2025,2,Approved,Reported unwell
+DEMO0011,Demo Employee 011,Assembly,SL,16/07/2025,21/07/2025,5,Approved,Medical certificate submitted
+DEMO0004,Demo Employee 004,Body Shop,CL,18/07/2025,19/07/2025,2,Approved,Casual leave application
+DEMO0049,Demo Employee 049,Quality,SL,18/07/2025,19/07/2025,2,Approved,Medical certificate submitted
+DEMO0002,Demo Employee 002,Assembly,SL,19/07/2025,21/07/2025,2,Approved,Medical certificate submitted
+DEMO0012,Demo Employee 012,Paint Shop,,19/07/2025,19/07/2025,1,Pending,
+DEMO0015,Demo Employee 015,Quality,SL,19/07/2025,24/07/2025,5,Approved,Reported unwell
+DEMO0020,Demo Employee 020,Body Shop,SL,19/07/2025,19/07/2025,1,Approved,Reported unwell
+DEMO0003,Demo Employee 003,Body Shop,CL,21/07/2025,22/07/2025,2,Approved,Casual leave application
+DEMO0043,Demo Employee 043,Maintenance,SL,21/07/2025,22/07/2025,2,Approved,Medical certificate submitted
+DEMO0044,Demo Employee 044,Body Shop,Special Leave,21/07/2025,22/07/2025,2,Approved,Official or special leave
+DEMO0049,Demo Employee 049,Quality,CL,21/07/2025,21/07/2025,1,Approved,Casual leave application
+DEMO0006,Demo Employee 006,Maintenance,SL,22/07/2025,22/07/2025,1,Approved,Medical certificate submitted
+DEMO0035,Demo Employee 035,Maintenance,CL,22/07/2025,22/07/2025,1,Approved,Casual leave application
+DEMO0051,Demo Employee 051,Quality,SL,23/07/2025,23/07/2025,1,Approved,Reported unwell
+DEMO0053,Demo Employee 053,Assembly,CL,23/07/2025,23/07/2025,1,Approved,Casual leave application
+DEMO0060,Demo Employee 060,Paint Shop,SL,23/07/2025,24/07/2025,2,Approved,Reported unwell
+DEMO0028,Demo Employee 028,Paint Shop,Festival Leave,24/07/2025,26/07/2025,3,Approved,Pooja leave request
+DEMO0058,Demo Employee 058,Quality,SL,24/07/2025,24/07/2025,1,Approved,Reported unwell
+DEMO0030,Demo Employee 030,Paint Shop,SL,25/07/2025,30/07/2025,5,Approved,Medical certificate submitted
+DEMO0055,Demo Employee 055,Body Shop,CL,26/07/2025,28/07/2025,2,Approved,Casual leave application
+DEMO0056,Demo Employee 056,Maintenance,CL,26/07/2025,26/07/2025,1,Approved,Casual leave application
+DEMO0034,Demo Employee 034,Assembly,SL,28/07/2025,30/07/2025,3,Approved,Reported unwell
+DEMO0005,Demo Employee 005,Quality,Personal,29/07/2025,29/07/2025,1,Approved,Personal work
+DEMO0026,Demo Employee 026,Quality,SL,29/07/2025,30/07/2025,2,Approved,Medical certificate submitted
+DEMO0039,Demo Employee 039,Paint Shop,Festival Leave,29/07/2025,31/07/2025,3,Approved,Festival vacation request
+DEMO0045,Demo Employee 045,Quality,Unauthorised Absence,29/07/2025,29/07/2025,1,Rejected,No approved leave application
+DEMO0002,Demo Employee 002,Assembly,SL,30/07/2025,30/07/2025,1,Approved,Reported unwell
+DEMO0012,Demo Employee 012,Paint Shop,CL,30/07/2025,30/07/2025,1,Approved,Casual leave application
+DEMO0028,Demo Employee 028,Paint Shop,SL,30/07/2025,31/07/2025,2,Approved,Medical certificate submitted
+DEMO0038,Demo Employee 038,Quality,CL,30/07/2025,31/07/2025,2,Approved,Casual leave application
+DEMO0056,Demo Employee 056,Maintenance,SL,30/07/2025,31/07/2025,2,Approved,Reported unwell
+DEMO0005,Demo Employee 005,Quality,,31/07/2025,31/07/2025,1,Pending,
+DEMO0046,Demo Employee 046,Assembly,CL,01/08/2025,01/08/2025,1,Approved,Casual leave application
+DEMO0034,Demo Employee 034,Assembly,SL,04/08/2025,04/08/2025,1,Approved,Reported unwell
+DEMO0023,Demo Employee 023,Quality,CL,05/08/2025,05/08/2025,1,Approved,Casual leave application
+DEMO0020,Demo Employee 020,Body Shop,Personal,06/08/2025,07/08/2025,2,Approved,Personal work
+DEMO0012,Demo Employee 012,Paint Shop,SL,07/08/2025,12/08/2025,5,Approved,Reported unwell
+DEMO0053,Demo Employee 053,Assembly,Unauthorised Absence,07/08/2025,07/08/2025,1,Rejected,No approved leave application
+DEMO0023,Demo Employee 023,Quality,CL,09/08/2025,09/08/2025,1,Approved,Casual leave application
+DEMO0057,Demo Employee 057,Quality,CL,09/08/2025,09/08/2025,1,Approved,Casual leave application
+DEMO0029,Demo Employee 029,Human Resources,SL,11/08/2025,13/08/2025,3,Approved,Reported unwell
+DEMO0030,Demo Employee 030,Paint Shop,CL,11/08/2025,11/08/2025,1,Approved,Casual leave application
+DEMO0038,Demo Employee 038,Quality,SL,11/08/2025,16/08/2025,5,Approved,Reported unwell
+DEMO0009,Demo Employee 009,Assembly,SL,12/08/2025,12/08/2025,1,Approved,Reported unwell
+DEMO0005,Demo Employee 005,Quality,SL,13/08/2025,14/08/2025,2,Approved,Medical certificate submitted
+DEMO0009,Demo Employee 009,Assembly,PL,14/08/2025,20/08/2025,5,Approved,Planned annual leave
+DEMO0057,Demo Employee 057,Quality,Festival Leave,14/08/2025,14/08/2025,1,Approved,Festival vacation request
+DEMO0010,Demo Employee 010,Body Shop,SL,16/08/2025,19/08/2025,3,Approved,Medical certificate submitted
+DEMO0029,Demo Employee 029,Human Resources,SL,16/08/2025,18/08/2025,2,Approved,Reported unwell
+DEMO0030,Demo Employee 030,Paint Shop,SL,16/08/2025,18/08/2025,2,Approved,Medical certificate submitted
+DEMO0032,Demo Employee 032,Maintenance,Festival Leave,16/08/2025,18/08/2025,2,Approved,Festival vacation request
+DEMO0053,Demo Employee 053,Assembly,Emergency,16/08/2025,18/08/2025,2,Approved,Urgent matter reported
+DEMO0057,Demo Employee 057,Quality,,18/08/2025,19/08/2025,2,Pending,
+DEMO0027,Demo Employee 027,Assembly,Personal,19/08/2025,19/08/2025,1,Approved,Personal work
+DEMO0045,Demo Employee 045,Quality,CL,19/08/2025,20/08/2025,2,Approved,Casual leave application
+DEMO0051,Demo Employee 051,Quality,CL,19/08/2025,20/08/2025,2,Approved,Casual leave application
+DEMO0012,Demo Employee 012,Paint Shop,CL,20/08/2025,20/08/2025,1,Approved,Casual leave application
+DEMO0017,Demo Employee 017,Assembly,SL,20/08/2025,25/08/2025,5,Approved,Medical certificate submitted
+DEMO0033,Demo Employee 033,Assembly,SL,20/08/2025,20/08/2025,1,Approved,Reported unwell
+DEMO0044,Demo Employee 044,Body Shop,Special Leave,20/08/2025,25/08/2025,5,Approved,Official or special leave
+DEMO0027,Demo Employee 027,Assembly,SL,21/08/2025,22/08/2025,2,Approved,Reported unwell
+DEMO0002,Demo Employee 002,Assembly,,22/08/2025,23/08/2025,2,Pending,
+DEMO0006,Demo Employee 006,Maintenance,SL,23/08/2025,23/08/2025,1,Approved,Medical certificate submitted
+DEMO0014,Demo Employee 014,Paint Shop,SL,23/08/2025,23/08/2025,1,Approved,Medical certificate submitted
+DEMO0018,Demo Employee 018,Engineering,PL,23/08/2025,27/08/2025,4,Approved,Planned annual leave
+DEMO0032,Demo Employee 032,Maintenance,CL,23/08/2025,23/08/2025,1,Approved,Casual leave application
+DEMO0035,Demo Employee 035,Maintenance,Personal,23/08/2025,25/08/2025,2,Approved,Personal work
+DEMO0045,Demo Employee 045,Quality,SL,23/08/2025,23/08/2025,1,Approved,Medical certificate submitted
+DEMO0046,Demo Employee 046,Assembly,CL,23/08/2025,25/08/2025,2,Approved,Casual leave application
+DEMO0058,Demo Employee 058,Quality,Special Leave,23/08/2025,25/08/2025,2,Approved,Official or special leave
+DEMO0053,Demo Employee 053,Assembly,SL,25/08/2025,25/08/2025,1,Approved,Medical certificate submitted
+DEMO0002,Demo Employee 002,Assembly,CL,26/08/2025,26/08/2025,1,Approved,Casual leave application
+DEMO0005,Demo Employee 005,Quality,Personal,26/08/2025,26/08/2025,1,Approved,Personal work
+DEMO0011,Demo Employee 011,Assembly,SL,26/08/2025,26/08/2025,1,Approved,Medical certificate submitted
+DEMO0020,Demo Employee 020,Body Shop,LWP,26/08/2025,27/08/2025,2,Approved,Leave without pay request
+DEMO0031,Demo Employee 031,Paint Shop,Festival Leave,26/08/2025,27/08/2025,2,Approved,Pooja leave request
+DEMO0047,Demo Employee 047,Paint Shop,Emergency,26/08/2025,28/08/2025,3,Approved,Urgent matter reported
+DEMO0020,Demo Employee 020,Body Shop,Unauthorised Absence,28/08/2025,29/08/2025,2,Rejected,No approved leave application
+DEMO0049,Demo Employee 049,Quality,Unauthorised Absence,28/08/2025,29/08/2025,2,Rejected,No approved leave application
+DEMO0053,Demo Employee 053,Assembly,PL,28/08/2025,01/09/2025,4,Approved,Planned annual leave
+DEMO0005,Demo Employee 005,Quality,SL,29/08/2025,03/09/2025,5,Approved,Medical certificate submitted
+DEMO0017,Demo Employee 017,Assembly,SL,29/08/2025,30/08/2025,2,Approved,Reported unwell
+DEMO0001,Demo Employee 001,Logistics,CL,01/09/2025,02/09/2025,2,Approved,Casual leave application
+DEMO0019,Demo Employee 019,Assembly,CL,01/09/2025,01/09/2025,1,Approved,Casual leave application
+DEMO0055,Demo Employee 055,Body Shop,CL,01/09/2025,01/09/2025,1,Approved,Casual leave application
+DEMO0020,Demo Employee 020,Body Shop,SL,02/09/2025,02/09/2025,1,Approved,Reported unwell
+DEMO0025,Demo Employee 025,Quality,SL,02/09/2025,02/09/2025,1,Approved,Medical certificate submitted
+DEMO0051,Demo Employee 051,Quality,SL,02/09/2025,02/09/2025,1,Approved,Reported unwell
+DEMO0058,Demo Employee 058,Quality,CL,02/09/2025,02/09/2025,1,Approved,Casual leave application
+DEMO0008,Demo Employee 008,Body Shop,CL,03/09/2025,03/09/2025,1,Approved,Casual leave application
+DEMO0025,Demo Employee 025,Quality,Emergency,03/09/2025,03/09/2025,1,Approved,Urgent matter reported
+DEMO0027,Demo Employee 027,Assembly,Personal,03/09/2025,04/09/2025,2,Approved,Personal work
+DEMO0035,Demo Employee 035,Maintenance,SL,03/09/2025,04/09/2025,2,Approved,Reported unwell
+DEMO0013,Demo Employee 013,Maintenance,Special Leave,04/09/2025,04/09/2025,1,Approved,Official or special leave
+DEMO0028,Demo Employee 028,Paint Shop,SL,04/09/2025,05/09/2025,2,Approved,Reported unwell
+DEMO0038,Demo Employee 038,Quality,CL,04/09/2025,05/09/2025,2,Approved,Casual leave application
+DEMO0045,Demo Employee 045,Quality,Festival Leave,04/09/2025,05/09/2025,2,Approved,Festival vacation request
+DEMO0053,Demo Employee 053,Assembly,Personal,04/09/2025,04/09/2025,1,Approved,Personal work
+DEMO0060,Demo Employee 060,Paint Shop,SL,04/09/2025,06/09/2025,3,Approved,Reported unwell
+DEMO0032,Demo Employee 032,Maintenance,Personal,05/09/2025,05/09/2025,1,Approved,Personal work
+DEMO0033,Demo Employee 033,Assembly,PL,05/09/2025,13/09/2025,8,Approved,Planned annual leave
+DEMO0040,Demo Employee 040,Logistics,SL,05/09/2025,10/09/2025,5,Approved,Medical certificate submitted
+DEMO0006,Demo Employee 006,Maintenance,CL,06/09/2025,06/09/2025,1,Approved,Casual leave application
+DEMO0044,Demo Employee 044,Body Shop,PL,08/09/2025,13/09/2025,6,Approved,Planned annual leave
+DEMO0059,Demo Employee 059,Assembly,Festival Leave,08/09/2025,09/09/2025,2,Approved,Pooja leave request
+DEMO0023,Demo Employee 023,Quality,SL,09/09/2025,10/09/2025,2,Approved,Reported unwell
+DEMO0026,Demo Employee 026,Quality,PL,09/09/2025,19/09/2025,10,Approved,Planned annual leave
+DEMO0002,Demo Employee 002,Assembly,SL,10/09/2025,10/09/2025,1,Approved,Medical certificate submitted
+DEMO0007,Demo Employee 007,Maintenance,Emergency,10/09/2025,12/09/2025,3,Approved,Urgent matter reported
+DEMO0015,Demo Employee 015,Quality,SL,11/09/2025,11/09/2025,1,Approved,Reported unwell
+DEMO0016,Demo Employee 016,Assembly,Personal,11/09/2025,11/09/2025,1,Approved,Personal work
+DEMO0019,Demo Employee 019,Assembly,Emergency,11/09/2025,13/09/2025,3,Approved,Urgent matter reported
+DEMO0039,Demo Employee 039,Paint Shop,CL,11/09/2025,11/09/2025,1,Approved,Casual leave application
+DEMO0010,Demo Employee 010,Body Shop,SL,12/09/2025,17/09/2025,5,Approved,Medical certificate submitted
+DEMO0018,Demo Employee 018,Engineering,SL,13/09/2025,16/09/2025,3,Approved,Reported unwell
+DEMO0020,Demo Employee 020,Body Shop,SL,13/09/2025,18/09/2025,5,Approved,Medical certificate submitted
+DEMO0030,Demo Employee 030,Paint Shop,CL,13/09/2025,15/09/2025,2,Approved,Casual leave application
+DEMO0009,Demo Employee 009,Assembly,SL,15/09/2025,16/09/2025,2,Approved,Medical certificate submitted
+DEMO0031,Demo Employee 031,Paint Shop,CL,16/09/2025,16/09/2025,1,Approved,Casual leave application
+DEMO0054,Demo Employee 054,Logistics,Emergency,16/09/2025,16/09/2025,1,Approved,Urgent matter reported
+DEMO0037,Demo Employee 037,Maintenance,Unauthorised Absence,17/09/2025,17/09/2025,1,Rejected,No approved leave application
+DEMO0017,Demo Employee 017,Assembly,Personal,18/09/2025,19/09/2025,2,Approved,Personal work
+DEMO0060,Demo Employee 060,Paint Shop,LWP,18/09/2025,23/09/2025,5,Approved,Leave without pay request
+DEMO0035,Demo Employee 035,Maintenance,CL,19/09/2025,20/09/2025,2,Approved,Casual leave application
+DEMO0040,Demo Employee 040,Logistics,SL,19/09/2025,24/09/2025,5,Approved,Reported unwell
+DEMO0041,Demo Employee 041,Assembly,Emergency,19/09/2025,19/09/2025,1,Approved,Urgent matter reported
+DEMO0053,Demo Employee 053,Assembly,Personal,19/09/2025,20/09/2025,2,Approved,Personal work
+DEMO0007,Demo Employee 007,Maintenance,CL,20/09/2025,20/09/2025,1,Approved,Casual leave application
+DEMO0039,Demo Employee 039,Paint Shop,SL,20/09/2025,20/09/2025,1,Approved,Medical certificate submitted
+DEMO0029,Demo Employee 029,Human Resources,CL,22/09/2025,23/09/2025,2,Approved,Casual leave application
+DEMO0039,Demo Employee 039,Paint Shop,PL,22/09/2025,03/10/2025,10,Approved,Planned annual leave
+DEMO0055,Demo Employee 055,Body Shop,SL,22/09/2025,26/09/2025,5,Approved,Medical certificate submitted
+DEMO0006,Demo Employee 006,Maintenance,SL,23/09/2025,24/09/2025,2,Approved,Reported unwell
+DEMO0050,Demo Employee 050,Body Shop,Personal,23/09/2025,23/09/2025,1,Approved,Personal work
+DEMO0018,Demo Employee 018,Engineering,SL,24/09/2025,25/09/2025,2,Approved,Reported unwell
+DEMO0023,Demo Employee 023,Quality,SL,24/09/2025,29/09/2025,5,Approved,Medical certificate submitted
+DEMO0031,Demo Employee 031,Paint Shop,SL,24/09/2025,24/09/2025,1,Approved,Medical certificate submitted
+DEMO0050,Demo Employee 050,Body Shop,PL,24/09/2025,30/09/2025,6,Approved,Planned annual leave
+DEMO0007,Demo Employee 007,Maintenance,PL,25/09/2025,27/09/2025,3,Approved,Planned annual leave
+DEMO0051,Demo Employee 051,Quality,SL,25/09/2025,27/09/2025,3,Approved,Reported unwell
+DEMO0002,Demo Employee 002,Assembly,CL,26/09/2025,26/09/2025,1,Approved,Casual leave application
+DEMO0019,Demo Employee 019,Assembly,SL,26/09/2025,29/09/2025,3,Approved,Reported unwell
+DEMO0038,Demo Employee 038,Quality,SL,26/09/2025,26/09/2025,1,Approved,Medical certificate submitted
+DEMO0041,Demo Employee 041,Assembly,Personal,26/09/2025,26/09/2025,1,Approved,Personal work
+DEMO0060,Demo Employee 060,Paint Shop,SL,26/09/2025,01/10/2025,5,Approved,Reported unwell
+DEMO0001,Demo Employee 001,Logistics,PL,27/09/2025,04/10/2025,6,Approved,Planned annual leave
+DEMO0038,Demo Employee 038,Quality,Festival Leave,27/09/2025,27/09/2025,1,Approved,Festival vacation request
+DEMO0041,Demo Employee 041,Assembly,Unauthorised Absence,27/09/2025,27/09/2025,1,Rejected,No approved leave application
+DEMO0046,Demo Employee 046,Assembly,SL,27/09/2025,30/09/2025,3,Approved,Reported unwell
+DEMO0059,Demo Employee 059,Assembly,CL,29/09/2025,29/09/2025,1,Approved,Casual leave application
+DEMO0008,Demo Employee 008,Body Shop,SL,30/09/2025,01/10/2025,2,Approved,Reported unwell
+DEMO0033,Demo Employee 033,Assembly,Personal,30/09/2025,30/09/2025,1,Approved,Personal work
+DEMO0055,Demo Employee 055,Body Shop,Festival Leave,30/09/2025,01/10/2025,2,Approved,Pooja leave request
+DEMO0021,Demo Employee 021,Body Shop,CL,01/10/2025,01/10/2025,1,Approved,Casual leave application
+DEMO0027,Demo Employee 027,Assembly,SL,01/10/2025,03/10/2025,2,Approved,Medical certificate submitted
+DEMO0054,Demo Employee 054,Logistics,Personal,01/10/2025,03/10/2025,2,Approved,Personal work
+DEMO0050,Demo Employee 050,Body Shop,SL,03/10/2025,04/10/2025,2,Approved,Reported unwell
+DEMO0052,Demo Employee 052,Engineering,CL,03/10/2025,03/10/2025,1,Approved,Casual leave application
+DEMO0058,Demo Employee 058,Quality,CL,03/10/2025,03/10/2025,1,Approved,Casual leave application
+DEMO0048,Demo Employee 048,Maintenance,CL,04/10/2025,04/10/2025,1,Approved,Casual leave application
+DEMO0054,Demo Employee 054,Logistics,SL,04/10/2025,09/10/2025,5,Approved,Medical certificate submitted
+DEMO0018,Demo Employee 018,Engineering,CL,06/10/2025,07/10/2025,2,Approved,Casual leave application
+DEMO0006,Demo Employee 006,Maintenance,CL,07/10/2025,07/10/2025,1,Approved,Casual leave application
+DEMO0020,Demo Employee 020,Body Shop,PL,07/10/2025,17/10/2025,10,Approved,Planned annual leave
+DEMO0050,Demo Employee 050,Body Shop,CL,07/10/2025,08/10/2025,2,Approved,Casual leave application
+DEMO0044,Demo Employee 044,Body Shop,CL,08/10/2025,09/10/2025,2,Approved,Casual leave application
+DEMO0017,Demo Employee 017,Assembly,Personal,10/10/2025,11/10/2025,2,Approved,Personal work
+DEMO0054,Demo Employee 054,Logistics,PL,10/10/2025,13/10/2025,3,Approved,Planned annual leave
+DEMO0058,Demo Employee 058,Quality,Personal,10/10/2025,10/10/2025,1,Approved,Personal work
+DEMO0004,Demo Employee 004,Body Shop,CL,11/10/2025,13/10/2025,2,Approved,Casual leave application
+DEMO0033,Demo Employee 033,Assembly,PL,13/10/2025,21/10/2025,8,Approved,Planned annual leave
+DEMO0050,Demo Employee 050,Body Shop,Unauthorised Absence,13/10/2025,13/10/2025,1,Rejected,No approved leave application
+DEMO0058,Demo Employee 058,Quality,CL,13/10/2025,13/10/2025,1,Approved,Casual leave application
+DEMO0049,Demo Employee 049,Quality,Emergency,14/10/2025,15/10/2025,2,Approved,Urgent matter reported
+DEMO0056,Demo Employee 056,Maintenance,Personal,14/10/2025,15/10/2025,2,Approved,Personal work
+DEMO0002,Demo Employee 002,Assembly,CL,15/10/2025,15/10/2025,1,Approved,Casual leave application
+DEMO0014,Demo Employee 014,Paint Shop,CL,15/10/2025,15/10/2025,1,Approved,Casual leave application
+DEMO0037,Demo Employee 037,Maintenance,Personal,15/10/2025,15/10/2025,1,Approved,Personal work
+DEMO0022,Demo Employee 022,Maintenance,Unauthorised Absence,16/10/2025,17/10/2025,2,Rejected,No approved leave application
+DEMO0001,Demo Employee 001,Logistics,CL,17/10/2025,17/10/2025,1,Approved,Casual leave application
+DEMO0024,Demo Employee 024,Paint Shop,SL,17/10/2025,17/10/2025,1,Approved,Reported unwell
+DEMO0060,Demo Employee 060,Paint Shop,CL,17/10/2025,17/10/2025,1,Approved,Casual leave application
+DEMO0008,Demo Employee 008,Body Shop,SL,18/10/2025,18/10/2025,1,Approved,Reported unwell
+DEMO0057,Demo Employee 057,Quality,CL,18/10/2025,18/10/2025,1,Approved,Casual leave application
+DEMO0007,Demo Employee 007,Maintenance,PL,20/10/2025,22/10/2025,3,Approved,Planned annual leave
+DEMO0013,Demo Employee 013,Maintenance,Personal,20/10/2025,20/10/2025,1,Approved,Personal work
+DEMO0017,Demo Employee 017,Assembly,Special Leave,20/10/2025,24/10/2025,5,Approved,Official or special leave
+DEMO0023,Demo Employee 023,Quality,SL,20/10/2025,20/10/2025,1,Approved,Medical certificate submitted
+DEMO0003,Demo Employee 003,Body Shop,,22/10/2025,22/10/2025,1,Pending,
+DEMO0004,Demo Employee 004,Body Shop,CL,22/10/2025,22/10/2025,1,Approved,Casual leave application
+DEMO0013,Demo Employee 013,Maintenance,SL,22/10/2025,22/10/2025,1,Approved,Reported unwell
+DEMO0015,Demo Employee 015,Quality,CL,22/10/2025,22/10/2025,1,Approved,Casual leave application
+DEMO0047,Demo Employee 047,Paint Shop,CL,22/10/2025,22/10/2025,1,Approved,Casual leave application
+DEMO0010,Demo Employee 010,Body Shop,SL,23/10/2025,28/10/2025,5,Approved,Medical certificate submitted
+DEMO0011,Demo Employee 011,Assembly,LWP,23/10/2025,24/10/2025,2,Approved,Leave without pay request
+DEMO0030,Demo Employee 030,Paint Shop,,24/10/2025,25/10/2025,2,Pending,
+DEMO0032,Demo Employee 032,Maintenance,Special Leave,24/10/2025,04/11/2025,10,Approved,Official or special leave
+DEMO0047,Demo Employee 047,Paint Shop,CL,24/10/2025,25/10/2025,2,Approved,Casual leave application
+DEMO0027,Demo Employee 027,Assembly,CL,25/10/2025,25/10/2025,1,Approved,Casual leave application
+DEMO0035,Demo Employee 035,Maintenance,Emergency,25/10/2025,25/10/2025,1,Approved,Urgent matter reported
+DEMO0051,Demo Employee 051,Quality,CL,25/10/2025,25/10/2025,1,Approved,Casual leave application
+DEMO0056,Demo Employee 056,Maintenance,Special Leave,25/10/2025,27/10/2025,2,Approved,Official or special leave
+DEMO0016,Demo Employee 016,Assembly,Personal,27/10/2025,27/10/2025,1,Approved,Personal work
+DEMO0004,Demo Employee 004,Body Shop,LWP,29/10/2025,03/11/2025,5,Approved,Leave without pay request
+DEMO0015,Demo Employee 015,Quality,SL,29/10/2025,29/10/2025,1,Approved,Medical certificate submitted
+DEMO0023,Demo Employee 023,Quality,LWP,29/10/2025,06/11/2025,8,Approved,Leave without pay request
+DEMO0026,Demo Employee 026,Quality,Unauthorised Absence,29/10/2025,30/10/2025,2,Rejected,No approved leave application
+DEMO0040,Demo Employee 040,Logistics,SL,29/10/2025,31/10/2025,3,Approved,Reported unwell
+DEMO0009,Demo Employee 009,Assembly,,31/10/2025,31/10/2025,1,Pending,
+DEMO0033,Demo Employee 033,Assembly,SL,31/10/2025,01/11/2025,2,Approved,Reported unwell
+DEMO0043,Demo Employee 043,Maintenance,Special Leave,31/10/2025,01/11/2025,2,Approved,Official or special leave
+DEMO0016,Demo Employee 016,Assembly,LWP,03/11/2025,04/11/2025,2,Approved,Leave without pay request
+DEMO0042,Demo Employee 042,Quality,Festival Leave,03/11/2025,03/11/2025,1,Approved,Pooja leave request
+DEMO0013,Demo Employee 013,Maintenance,SL,06/11/2025,06/11/2025,1,Approved,Reported unwell
+DEMO0038,Demo Employee 038,Quality,CL,06/11/2025,07/11/2025,2,Approved,Casual leave application
+DEMO0027,Demo Employee 027,Assembly,Festival Leave,07/11/2025,10/11/2025,3,Approved,Pooja leave request
+DEMO0043,Demo Employee 043,Maintenance,Unauthorised Absence,07/11/2025,08/11/2025,2,Rejected,No approved leave application
+DEMO0018,Demo Employee 018,Engineering,CL,08/11/2025,10/11/2025,2,Approved,Casual leave application
+DEMO0045,Demo Employee 045,Quality,CL,08/11/2025,08/11/2025,1,Approved,Casual leave application
+DEMO0048,Demo Employee 048,Maintenance,Personal,08/11/2025,08/11/2025,1,Approved,Personal work
+DEMO0040,Demo Employee 040,Logistics,Personal,11/11/2025,12/11/2025,2,Approved,Personal work
+DEMO0045,Demo Employee 045,Quality,SL,11/11/2025,11/11/2025,1,Approved,Medical certificate submitted
+DEMO0032,Demo Employee 032,Maintenance,PL,12/11/2025,14/11/2025,3,Approved,Planned annual leave
+DEMO0050,Demo Employee 050,Body Shop,PL,12/11/2025,17/11/2025,5,Approved,Planned annual leave
+DEMO0029,Demo Employee 029,Human Resources,CL,13/11/2025,13/11/2025,1,Approved,Casual leave application
+DEMO0012,Demo Employee 012,Paint Shop,CL,17/11/2025,17/11/2025,1,Approved,Casual leave application
+DEMO0033,Demo Employee 033,Assembly,Unauthorised Absence,17/11/2025,17/11/2025,1,Rejected,No approved leave application
+DEMO0046,Demo Employee 046,Assembly,Festival Leave,17/11/2025,20/11/2025,4,Approved,Pooja leave request
+DEMO0047,Demo Employee 047,Paint Shop,SL,17/11/2025,18/11/2025,2,Approved,Reported unwell
+DEMO0014,Demo Employee 014,Paint Shop,,18/11/2025,19/11/2025,2,Pending,
+DEMO0043,Demo Employee 043,Maintenance,LWP,18/11/2025,20/11/2025,3,Approved,Leave without pay request
+DEMO0002,Demo Employee 002,Assembly,Special Leave,19/11/2025,29/11/2025,10,Approved,Official or special leave
+DEMO0004,Demo Employee 004,Body Shop,PL,19/11/2025,21/11/2025,3,Approved,Planned annual leave
+DEMO0018,Demo Employee 018,Engineering,CL,19/11/2025,19/11/2025,1,Approved,Casual leave application
+DEMO0018,Demo Employee 018,Engineering,Personal,21/11/2025,22/11/2025,2,Approved,Personal work
+DEMO0001,Demo Employee 001,Logistics,PL,22/11/2025,01/12/2025,8,Approved,Planned annual leave
+DEMO0027,Demo Employee 027,Assembly,CL,22/11/2025,24/11/2025,2,Approved,Casual leave application
+DEMO0033,Demo Employee 033,Assembly,CL,22/11/2025,22/11/2025,1,Approved,Casual leave application
+DEMO0040,Demo Employee 040,Logistics,CL,22/11/2025,22/11/2025,1,Approved,Casual leave application
+DEMO0053,Demo Employee 053,Assembly,Special Leave,22/11/2025,22/11/2025,1,Approved,Official or special leave
+DEMO0008,Demo Employee 008,Body Shop,PL,24/11/2025,26/11/2025,3,Approved,Planned annual leave
+DEMO0033,Demo Employee 033,Assembly,Emergency,24/11/2025,25/11/2025,2,Approved,Urgent matter reported
+DEMO0051,Demo Employee 051,Quality,SL,25/11/2025,25/11/2025,1,Approved,Medical certificate submitted
+DEMO0036,Demo Employee 036,Paint Shop,CL,26/11/2025,26/11/2025,1,Approved,Casual leave application
+DEMO0024,Demo Employee 024,Paint Shop,Special Leave,27/11/2025,08/12/2025,10,Approved,Official or special leave
+DEMO0044,Demo Employee 044,Body Shop,CL,27/11/2025,27/11/2025,1,Approved,Casual leave application
+DEMO0053,Demo Employee 053,Assembly,SL,28/11/2025,03/12/2025,5,Approved,Reported unwell
+DEMO0060,Demo Employee 060,Paint Shop,,29/11/2025,29/11/2025,1,Pending,
+DEMO0021,Demo Employee 021,Body Shop,PL,01/12/2025,03/12/2025,3,Approved,Planned annual leave
+DEMO0014,Demo Employee 014,Paint Shop,SL,02/12/2025,03/12/2025,2,Approved,Reported unwell
+DEMO0025,Demo Employee 025,Quality,Emergency,02/12/2025,04/12/2025,3,Approved,Urgent matter reported
+DEMO0029,Demo Employee 029,Human Resources,SL,02/12/2025,03/12/2025,2,Approved,Reported unwell
+DEMO0030,Demo Employee 030,Paint Shop,CL,02/12/2025,02/12/2025,1,Approved,Casual leave application
+DEMO0055,Demo Employee 055,Body Shop,Personal,02/12/2025,02/12/2025,1,Approved,Personal work
+DEMO0016,Demo Employee 016,Assembly,,03/12/2025,04/12/2025,2,Pending,
+DEMO0046,Demo Employee 046,Assembly,Special Leave,03/12/2025,04/12/2025,2,Approved,Official or special leave
+DEMO0017,Demo Employee 017,Assembly,PL,04/12/2025,06/12/2025,3,Approved,Planned annual leave
+DEMO0051,Demo Employee 051,Quality,CL,04/12/2025,05/12/2025,2,Approved,Casual leave application
+DEMO0007,Demo Employee 007,Maintenance,,05/12/2025,06/12/2025,2,Pending,
+DEMO0039,Demo Employee 039,Paint Shop,SL,05/12/2025,06/12/2025,2,Approved,Reported unwell
+DEMO0047,Demo Employee 047,Paint Shop,CL,06/12/2025,08/12/2025,2,Approved,Casual leave application
+DEMO0010,Demo Employee 010,Body Shop,PL,09/12/2025,12/12/2025,4,Approved,Planned annual leave
+DEMO0013,Demo Employee 013,Maintenance,CL,09/12/2025,10/12/2025,2,Approved,Casual leave application
+DEMO0051,Demo Employee 051,Quality,CL,12/12/2025,12/12/2025,1,Approved,Casual leave application
+DEMO0040,Demo Employee 040,Logistics,CL,13/12/2025,15/12/2025,2,Approved,Casual leave application
+DEMO0049,Demo Employee 049,Quality,SL,13/12/2025,13/12/2025,1,Approved,Reported unwell
+DEMO0016,Demo Employee 016,Assembly,SL,15/12/2025,19/12/2025,5,Approved,Medical certificate submitted
+DEMO0031,Demo Employee 031,Paint Shop,CL,15/12/2025,16/12/2025,2,Approved,Casual leave application
+DEMO0048,Demo Employee 048,Maintenance,CL,15/12/2025,15/12/2025,1,Approved,Casual leave application
+DEMO0022,Demo Employee 022,Maintenance,,16/12/2025,16/12/2025,1,Pending,
+DEMO0054,Demo Employee 054,Logistics,SL,16/12/2025,17/12/2025,2,Approved,Medical certificate submitted
+DEMO0051,Demo Employee 051,Quality,Unauthorised Absence,17/12/2025,18/12/2025,2,Rejected,No approved leave application
+DEMO0043,Demo Employee 043,Maintenance,CL,18/12/2025,18/12/2025,1,Approved,Casual leave application
+DEMO0053,Demo Employee 053,Assembly,PL,18/12/2025,29/12/2025,10,Approved,Planned annual leave
+DEMO0058,Demo Employee 058,Quality,SL,18/12/2025,20/12/2025,3,Approved,Reported unwell
+DEMO0059,Demo Employee 059,Assembly,SL,18/12/2025,20/12/2025,3,Approved,Reported unwell
+DEMO0022,Demo Employee 022,Maintenance,PL,19/12/2025,24/12/2025,5,Approved,Planned annual leave
+DEMO0006,Demo Employee 006,Maintenance,,20/12/2025,20/12/2025,1,Pending,
+DEMO0040,Demo Employee 040,Logistics,CL,22/12/2025,22/12/2025,1,Approved,Casual leave application
+DEMO0004,Demo Employee 004,Body Shop,Emergency,23/12/2025,23/12/2025,1,Approved,Urgent matter reported
+DEMO0007,Demo Employee 007,Maintenance,Festival Leave,23/12/2025,25/12/2025,3,Approved,Festival vacation request
+DEMO0023,Demo Employee 023,Quality,CL,23/12/2025,23/12/2025,1,Approved,Casual leave application
+DEMO0026,Demo Employee 026,Quality,Special Leave,23/12/2025,24/12/2025,2,Approved,Official or special leave
+DEMO0015,Demo Employee 015,Quality,Festival Leave,24/12/2025,27/12/2025,4,Approved,Pooja leave request
+DEMO0014,Demo Employee 014,Paint Shop,Festival Leave,25/12/2025,27/12/2025,3,Approved,Pooja leave request
+DEMO0051,Demo Employee 051,Quality,CL,25/12/2025,25/12/2025,1,Approved,Casual leave application
+DEMO0007,Demo Employee 007,Maintenance,CL,26/12/2025,27/12/2025,2,Approved,Casual leave application
+DEMO0018,Demo Employee 018,Engineering,CL,26/12/2025,26/12/2025,1,Approved,Casual leave application
+DEMO0017,Demo Employee 017,Assembly,Emergency,29/12/2025,29/12/2025,1,Approved,Urgent matter reported
+DEMO0017,Demo Employee 017,Assembly,SL,30/12/2025,31/12/2025,2,Approved,Reported unwell
+DEMO0044,Demo Employee 044,Body Shop,CL,30/12/2025,30/12/2025,1,Approved,Casual leave application
+DEMO0028,Demo Employee 028,Paint Shop,CL,31/12/2025,31/12/2025,1,Approved,Casual leave application
+DEMO0054,Demo Employee 054,Logistics,SL,31/12/2025,05/01/2026,5,Approved,Reported unwell
+DEMO0055,Demo Employee 055,Body Shop,,31/12/2025,31/12/2025,1,Pending,
+DEMO0021,Demo Employee 021,Body Shop,CL,01/01/2026,01/01/2026,1,Approved,Casual leave application
+DEMO0053,Demo Employee 053,Assembly,PL,01/01/2026,12/01/2026,10,Approved,Planned annual leave
+DEMO0058,Demo Employee 058,Quality,CL,01/01/2026,01/01/2026,1,Approved,Casual leave application
+DEMO0018,Demo Employee 018,Engineering,Emergency,02/01/2026,02/01/2026,1,Approved,Urgent matter reported
+DEMO0015,Demo Employee 015,Quality,CL,03/01/2026,03/01/2026,1,Approved,Casual leave application
+DEMO0039,Demo Employee 039,Paint Shop,Unauthorised Absence,03/01/2026,03/01/2026,1,Rejected,No approved leave application
+DEMO0052,Demo Employee 052,Engineering,CL,03/01/2026,03/01/2026,1,Approved,Casual leave application
+DEMO0024,Demo Employee 024,Paint Shop,Unauthorised Absence,06/01/2026,06/01/2026,1,Rejected,No approved leave application
+DEMO0011,Demo Employee 011,Assembly,,07/01/2026,08/01/2026,2,Pending,
+DEMO0028,Demo Employee 028,Paint Shop,Personal,07/01/2026,07/01/2026,1,Approved,Personal work
+DEMO0010,Demo Employee 010,Body Shop,CL,08/01/2026,08/01/2026,1,Approved,Casual leave application
+DEMO0054,Demo Employee 054,Logistics,CL,08/01/2026,08/01/2026,1,Approved,Casual leave application
+DEMO0006,Demo Employee 006,Maintenance,,09/01/2026,09/01/2026,1,Pending,
+DEMO0054,Demo Employee 054,Logistics,SL,09/01/2026,10/01/2026,2,Approved,Reported unwell
+DEMO0036,Demo Employee 036,Paint Shop,,10/01/2026,12/01/2026,2,Pending,
+DEMO0059,Demo Employee 059,Assembly,PL,10/01/2026,19/01/2026,8,Approved,Planned annual leave
+DEMO0022,Demo Employee 022,Maintenance,SL,12/01/2026,16/01/2026,5,Approved,Reported unwell
+DEMO0049,Demo Employee 049,Quality,CL,12/01/2026,13/01/2026,2,Approved,Casual leave application
+DEMO0012,Demo Employee 012,Paint Shop,,14/01/2026,15/01/2026,2,Pending,
+DEMO0032,Demo Employee 032,Maintenance,SL,14/01/2026,15/01/2026,2,Approved,Reported unwell
+DEMO0013,Demo Employee 013,Maintenance,SL,15/01/2026,17/01/2026,3,Approved,Reported unwell
+DEMO0027,Demo Employee 027,Assembly,SL,15/01/2026,16/01/2026,2,Approved,Medical certificate submitted
+DEMO0055,Demo Employee 055,Body Shop,CL,15/01/2026,16/01/2026,2,Approved,Casual leave application
+DEMO0058,Demo Employee 058,Quality,SL,15/01/2026,15/01/2026,1,Approved,Reported unwell
+DEMO0018,Demo Employee 018,Engineering,SL,16/01/2026,19/01/2026,3,Approved,Medical certificate submitted
+DEMO0023,Demo Employee 023,Quality,Unauthorised Absence,16/01/2026,16/01/2026,1,Rejected,No approved leave application
+DEMO0035,Demo Employee 035,Maintenance,CL,16/01/2026,17/01/2026,2,Approved,Casual leave application
+DEMO0030,Demo Employee 030,Paint Shop,SL,17/01/2026,19/01/2026,2,Approved,Reported unwell
+DEMO0006,Demo Employee 006,Maintenance,Personal,19/01/2026,19/01/2026,1,Approved,Personal work
+DEMO0017,Demo Employee 017,Assembly,CL,20/01/2026,20/01/2026,1,Approved,Casual leave application
+DEMO0033,Demo Employee 033,Assembly,SL,20/01/2026,21/01/2026,2,Approved,Reported unwell
+DEMO0047,Demo Employee 047,Paint Shop,Unauthorised Absence,20/01/2026,20/01/2026,1,Rejected,No approved leave application
+DEMO0027,Demo Employee 027,Assembly,SL,21/01/2026,27/01/2026,5,Approved,Medical certificate submitted
+DEMO0055,Demo Employee 055,Body Shop,SL,21/01/2026,22/01/2026,2,Approved,Reported unwell
+DEMO0033,Demo Employee 033,Assembly,Festival Leave,22/01/2026,27/01/2026,4,Approved,Festival vacation request
+DEMO0008,Demo Employee 008,Body Shop,Emergency,23/01/2026,27/01/2026,3,Approved,Urgent matter reported
+DEMO0009,Demo Employee 009,Assembly,Special Leave,23/01/2026,23/01/2026,1,Approved,Official or special leave
+DEMO0031,Demo Employee 031,Paint Shop,CL,24/01/2026,24/01/2026,1,Approved,Casual leave application
+DEMO0045,Demo Employee 045,Quality,LWP,24/01/2026,30/01/2026,5,Approved,Leave without pay request
+DEMO0020,Demo Employee 020,Body Shop,SL,27/01/2026,28/01/2026,2,Approved,Reported unwell
+DEMO0053,Demo Employee 053,Assembly,CL,27/01/2026,27/01/2026,1,Approved,Casual leave application
+DEMO0024,Demo Employee 024,Paint Shop,Festival Leave,28/01/2026,29/01/2026,2,Approved,Festival vacation request
+DEMO0036,Demo Employee 036,Paint Shop,CL,29/01/2026,30/01/2026,2,Approved,Casual leave application
+DEMO0029,Demo Employee 029,Human Resources,CL,30/01/2026,30/01/2026,1,Approved,Casual leave application
+DEMO0019,Demo Employee 019,Assembly,PL,02/02/2026,07/02/2026,6,Approved,Planned annual leave
+DEMO0041,Demo Employee 041,Assembly,Personal,02/02/2026,02/02/2026,1,Approved,Personal work
+DEMO0006,Demo Employee 006,Maintenance,CL,03/02/2026,03/02/2026,1,Approved,Casual leave application
+DEMO0041,Demo Employee 041,Assembly,PL,04/02/2026,09/02/2026,5,Approved,Planned annual leave
+DEMO0027,Demo Employee 027,Assembly,Personal,05/02/2026,05/02/2026,1,Approved,Personal work
+DEMO0032,Demo Employee 032,Maintenance,Personal,05/02/2026,05/02/2026,1,Approved,Personal work
+DEMO0035,Demo Employee 035,Maintenance,SL,06/02/2026,07/02/2026,2,Approved,Reported unwell
+DEMO0005,Demo Employee 005,Quality,CL,07/02/2026,07/02/2026,1,Approved,Casual leave application
+DEMO0012,Demo Employee 012,Paint Shop,CL,09/02/2026,09/02/2026,1,Approved,Casual leave application
+DEMO0027,Demo Employee 027,Assembly,CL,10/02/2026,10/02/2026,1,Approved,Casual leave application
+DEMO0030,Demo Employee 030,Paint Shop,CL,10/02/2026,10/02/2026,1,Approved,Casual leave application
+DEMO0050,Demo Employee 050,Body Shop,Special Leave,10/02/2026,14/02/2026,5,Approved,Official or special leave
+DEMO0013,Demo Employee 013,Maintenance,Personal,12/02/2026,12/02/2026,1,Approved,Personal work
+DEMO0013,Demo Employee 013,Maintenance,Personal,13/02/2026,13/02/2026,1,Approved,Personal work
+DEMO0025,Demo Employee 025,Quality,CL,13/02/2026,13/02/2026,1,Approved,Casual leave application
+DEMO0014,Demo Employee 014,Paint Shop,CL,14/02/2026,16/02/2026,2,Approved,Casual leave application
+DEMO0032,Demo Employee 032,Maintenance,CL,14/02/2026,14/02/2026,1,Approved,Casual leave application
+DEMO0057,Demo Employee 057,Quality,SL,16/02/2026,20/02/2026,5,Approved,Medical certificate submitted
+DEMO0006,Demo Employee 006,Maintenance,,17/02/2026,17/02/2026,1,Pending,
+DEMO0053,Demo Employee 053,Assembly,CL,17/02/2026,17/02/2026,1,Approved,Casual leave application
+DEMO0021,Demo Employee 021,Body Shop,CL,18/02/2026,18/02/2026,1,Approved,Casual leave application
+DEMO0041,Demo Employee 041,Assembly,SL,18/02/2026,23/02/2026,5,Approved,Medical certificate submitted
+DEMO0052,Demo Employee 052,Engineering,,18/02/2026,18/02/2026,1,Pending,
+DEMO0055,Demo Employee 055,Body Shop,CL,18/02/2026,18/02/2026,1,Approved,Casual leave application
+DEMO0004,Demo Employee 004,Body Shop,,19/02/2026,20/02/2026,2,Pending,
+DEMO0037,Demo Employee 037,Maintenance,CL,20/02/2026,20/02/2026,1,Approved,Casual leave application
+DEMO0055,Demo Employee 055,Body Shop,Personal,20/02/2026,21/02/2026,2,Approved,Personal work
+DEMO0005,Demo Employee 005,Quality,SL,21/02/2026,24/02/2026,3,Approved,Reported unwell
+DEMO0044,Demo Employee 044,Body Shop,CL,21/02/2026,23/02/2026,2,Approved,Casual leave application
+DEMO0054,Demo Employee 054,Logistics,PL,23/02/2026,28/02/2026,6,Approved,Planned annual leave
+DEMO0013,Demo Employee 013,Maintenance,Unauthorised Absence,25/02/2026,25/02/2026,1,Rejected,No approved leave application
+DEMO0017,Demo Employee 017,Assembly,Festival Leave,25/02/2026,25/02/2026,1,Approved,Festival vacation request
+DEMO0018,Demo Employee 018,Engineering,PL,25/02/2026,03/03/2026,6,Approved,Planned annual leave
+DEMO0027,Demo Employee 027,Assembly,SL,25/02/2026,25/02/2026,1,Approved,Medical certificate submitted
+DEMO0057,Demo Employee 057,Quality,Personal,26/02/2026,27/02/2026,2,Approved,Personal work
+DEMO0033,Demo Employee 033,Assembly,CL,27/02/2026,27/02/2026,1,Approved,Casual leave application
+DEMO0055,Demo Employee 055,Body Shop,SL,27/02/2026,27/02/2026,1,Approved,Medical certificate submitted
+DEMO0058,Demo Employee 058,Quality,Personal,28/02/2026,02/03/2026,2,Approved,Personal work
+DEMO0015,Demo Employee 015,Quality,LWP,03/03/2026,04/03/2026,2,Approved,Leave without pay request
+DEMO0029,Demo Employee 029,Human Resources,CL,03/03/2026,03/03/2026,1,Approved,Casual leave application
+DEMO0050,Demo Employee 050,Body Shop,CL,03/03/2026,04/03/2026,2,Approved,Casual leave application
+DEMO0059,Demo Employee 059,Assembly,Emergency,03/03/2026,03/03/2026,1,Approved,Urgent matter reported
+DEMO0037,Demo Employee 037,Maintenance,Special Leave,04/03/2026,14/03/2026,10,Approved,Official or special leave
+DEMO0046,Demo Employee 046,Assembly,PL,04/03/2026,12/03/2026,8,Approved,Planned annual leave
+DEMO0032,Demo Employee 032,Maintenance,SL,05/03/2026,07/03/2026,3,Approved,Medical certificate submitted
+DEMO0036,Demo Employee 036,Paint Shop,Festival Leave,05/03/2026,07/03/2026,3,Approved,Pooja leave request
+DEMO0056,Demo Employee 056,Maintenance,Festival Leave,05/03/2026,06/03/2026,2,Approved,Festival vacation request
+DEMO0027,Demo Employee 027,Assembly,CL,06/03/2026,06/03/2026,1,Approved,Casual leave application
+DEMO0052,Demo Employee 052,Engineering,PL,06/03/2026,14/03/2026,8,Approved,Planned annual leave
+DEMO0058,Demo Employee 058,Quality,Festival Leave,06/03/2026,07/03/2026,2,Approved,Festival vacation request
+DEMO0015,Demo Employee 015,Quality,SL,07/03/2026,10/03/2026,3,Approved,Medical certificate submitted
+DEMO0034,Demo Employee 034,Assembly,,09/03/2026,09/03/2026,1,Pending,
+DEMO0045,Demo Employee 045,Quality,CL,09/03/2026,10/03/2026,2,Approved,Casual leave application
+DEMO0049,Demo Employee 049,Quality,Personal,09/03/2026,10/03/2026,2,Approved,Personal work
+DEMO0031,Demo Employee 031,Paint Shop,CL,11/03/2026,12/03/2026,2,Approved,Casual leave application
+DEMO0049,Demo Employee 049,Quality,CL,11/03/2026,12/03/2026,2,Approved,Casual leave application
+DEMO0026,Demo Employee 026,Quality,Festival Leave,14/03/2026,17/03/2026,3,Approved,Pooja leave request
+DEMO0008,Demo Employee 008,Body Shop,Unauthorised Absence,16/03/2026,16/03/2026,1,Rejected,No approved leave application
+DEMO0032,Demo Employee 032,Maintenance,SL,17/03/2026,17/03/2026,1,Approved,Reported unwell
+DEMO0004,Demo Employee 004,Body Shop,Unauthorised Absence,18/03/2026,19/03/2026,2,Rejected,No approved leave application
+DEMO0027,Demo Employee 027,Assembly,PL,18/03/2026,20/03/2026,3,Approved,Planned annual leave
+DEMO0031,Demo Employee 031,Paint Shop,Personal,18/03/2026,18/03/2026,1,Approved,Personal work
+DEMO0013,Demo Employee 013,Maintenance,CL,19/03/2026,19/03/2026,1,Approved,Casual leave application
+DEMO0034,Demo Employee 034,Assembly,Festival Leave,19/03/2026,23/03/2026,4,Approved,Pooja leave request
+DEMO0040,Demo Employee 040,Logistics,Festival Leave,19/03/2026,20/03/2026,2,Approved,Pooja leave request
+DEMO0014,Demo Employee 014,Paint Shop,PL,20/03/2026,24/03/2026,4,Approved,Planned annual leave
+DEMO0021,Demo Employee 021,Body Shop,PL,20/03/2026,26/03/2026,6,Approved,Planned annual leave
+DEMO0030,Demo Employee 030,Paint Shop,,20/03/2026,20/03/2026,1,Pending,
+DEMO0017,Demo Employee 017,Assembly,Unauthorised Absence,21/03/2026,23/03/2026,2,Rejected,No approved leave application
+DEMO0037,Demo Employee 037,Maintenance,Festival Leave,21/03/2026,23/03/2026,2,Approved,Pooja leave request
+DEMO0059,Demo Employee 059,Assembly,Festival Leave,23/03/2026,24/03/2026,2,Approved,Pooja leave request
+DEMO0055,Demo Employee 055,Body Shop,Personal,24/03/2026,25/03/2026,2,Approved,Personal work
+DEMO0029,Demo Employee 029,Human Resources,CL,25/03/2026,26/03/2026,2,Approved,Casual leave application
+DEMO0051,Demo Employee 051,Quality,SL,26/03/2026,31/03/2026,5,Approved,Reported unwell
+DEMO0052,Demo Employee 052,Engineering,CL,26/03/2026,26/03/2026,1,Approved,Casual leave application
+DEMO0002,Demo Employee 002,Assembly,Personal,27/03/2026,27/03/2026,1,Approved,Personal work
+DEMO0008,Demo Employee 008,Body Shop,Festival Leave,27/03/2026,31/03/2026,4,Approved,Festival vacation request
+DEMO0009,Demo Employee 009,Assembly,Festival Leave,27/03/2026,28/03/2026,2,Approved,Festival vacation request
+DEMO0015,Demo Employee 015,Quality,,27/03/2026,27/03/2026,1,Pending,
+DEMO0017,Demo Employee 017,Assembly,SL,27/03/2026,30/03/2026,3,Approved,Medical certificate submitted
+DEMO0056,Demo Employee 056,Maintenance,CL,27/03/2026,27/03/2026,1,Approved,Casual leave application
+DEMO0003,Demo Employee 003,Body Shop,SL,28/03/2026,28/03/2026,1,Approved,Medical certificate submitted
+DEMO0033,Demo Employee 033,Assembly,Special Leave,28/03/2026,08/04/2026,10,Approved,Official or special leave
+DEMO0045,Demo Employee 045,Quality,Festival Leave,28/03/2026,31/03/2026,3,Approved,Pooja leave request
+DEMO0053,Demo Employee 053,Assembly,SL,28/03/2026,02/04/2026,5,Approved,Reported unwell
+DEMO0054,Demo Employee 054,Logistics,SL,30/03/2026,31/03/2026,2,Approved,Reported unwell
+DEMO0021,Demo Employee 021,Body Shop,Festival Leave,31/03/2026,02/04/2026,3,Approved,Festival vacation request
+DEMO0042,Demo Employee 042,Quality,Personal,31/03/2026,01/04/2026,2,Approved,Personal work
+DEMO0029,Demo Employee 029,Human Resources,,02/04/2026,02/04/2026,1,Pending,
+DEMO0015,Demo Employee 015,Quality,Festival Leave,03/04/2026,06/04/2026,3,Approved,Festival vacation request
+DEMO0016,Demo Employee 016,Assembly,SL,03/04/2026,06/04/2026,3,Approved,Medical certificate submitted
+DEMO0035,Demo Employee 035,Maintenance,Emergency,03/04/2026,06/04/2026,3,Approved,Urgent matter reported
+DEMO0040,Demo Employee 040,Logistics,Festival Leave,03/04/2026,04/04/2026,2,Approved,Pooja leave request
+DEMO0039,Demo Employee 039,Paint Shop,Festival Leave,04/04/2026,06/04/2026,2,Approved,Festival vacation request
+DEMO0008,Demo Employee 008,Body Shop,CL,06/04/2026,06/04/2026,1,Approved,Casual leave application
+DEMO0029,Demo Employee 029,Human Resources,SL,06/04/2026,06/04/2026,1,Approved,Reported unwell
+DEMO0040,Demo Employee 040,Logistics,CL,06/04/2026,06/04/2026,1,Approved,Casual leave application
+DEMO0050,Demo Employee 050,Body Shop,Festival Leave,06/04/2026,08/04/2026,3,Approved,Festival vacation request
+DEMO0056,Demo Employee 056,Maintenance,Emergency,06/04/2026,07/04/2026,2,Approved,Urgent matter reported
+DEMO0060,Demo Employee 060,Paint Shop,CL,06/04/2026,07/04/2026,2,Approved,Casual leave application
+DEMO0049,Demo Employee 049,Quality,CL,07/04/2026,07/04/2026,1,Approved,Casual leave application
+DEMO0006,Demo Employee 006,Maintenance,CL,08/04/2026,08/04/2026,1,Approved,Casual leave application
+DEMO0031,Demo Employee 031,Paint Shop,CL,08/04/2026,08/04/2026,1,Approved,Casual leave application
+DEMO0032,Demo Employee 032,Maintenance,CL,08/04/2026,09/04/2026,2,Approved,Casual leave application
+DEMO0036,Demo Employee 036,Paint Shop,Emergency,09/04/2026,10/04/2026,2,Approved,Urgent matter reported
+DEMO0054,Demo Employee 054,Logistics,Personal,09/04/2026,09/04/2026,1,Approved,Personal work
+DEMO0028,Demo Employee 028,Paint Shop,Personal,10/04/2026,10/04/2026,1,Approved,Personal work
+DEMO0043,Demo Employee 043,Maintenance,CL,11/04/2026,11/04/2026,1,Approved,Casual leave application
+DEMO0020,Demo Employee 020,Body Shop,SL,13/04/2026,14/04/2026,2,Approved,Reported unwell
+DEMO0036,Demo Employee 036,Paint Shop,CL,13/04/2026,14/04/2026,2,Approved,Casual leave application
+DEMO0041,Demo Employee 041,Assembly,CL,13/04/2026,14/04/2026,2,Approved,Casual leave application
+DEMO0025,Demo Employee 025,Quality,PL,17/04/2026,23/04/2026,6,Approved,Planned annual leave
+DEMO0046,Demo Employee 046,Assembly,PL,17/04/2026,20/04/2026,3,Approved,Planned annual leave
+DEMO0057,Demo Employee 057,Quality,PL,17/04/2026,25/04/2026,8,Approved,Planned annual leave
+DEMO0022,Demo Employee 022,Maintenance,Personal,18/04/2026,20/04/2026,2,Approved,Personal work
+DEMO0047,Demo Employee 047,Paint Shop,Emergency,18/04/2026,18/04/2026,1,Approved,Urgent matter reported
+DEMO0058,Demo Employee 058,Quality,CL,21/04/2026,21/04/2026,1,Approved,Casual leave application
+DEMO0009,Demo Employee 009,Assembly,SL,22/04/2026,22/04/2026,1,Approved,Medical certificate submitted
+DEMO0013,Demo Employee 013,Maintenance,SL,23/04/2026,23/04/2026,1,Approved,Medical certificate submitted
+DEMO0052,Demo Employee 052,Engineering,SL,23/04/2026,25/04/2026,3,Approved,Medical certificate submitted
+DEMO0018,Demo Employee 018,Engineering,PL,24/04/2026,04/05/2026,8,Approved,Planned annual leave
+DEMO0001,Demo Employee 001,Logistics,CL,25/04/2026,25/04/2026,1,Approved,Casual leave application
+DEMO0002,Demo Employee 002,Assembly,SL,25/04/2026,25/04/2026,1,Approved,Medical certificate submitted
+DEMO0055,Demo Employee 055,Body Shop,CL,25/04/2026,25/04/2026,1,Approved,Casual leave application
+DEMO0009,Demo Employee 009,Assembly,SL,27/04/2026,27/04/2026,1,Approved,Medical certificate submitted
+DEMO0053,Demo Employee 053,Assembly,Unauthorised Absence,27/04/2026,27/04/2026,1,Rejected,No approved leave application
+DEMO0054,Demo Employee 054,Logistics,Personal,27/04/2026,28/04/2026,2,Approved,Personal work
+DEMO0006,Demo Employee 006,Maintenance,Emergency,28/04/2026,28/04/2026,1,Approved,Urgent matter reported
+DEMO0040,Demo Employee 040,Logistics,PL,28/04/2026,05/05/2026,6,Approved,Planned annual leave
+DEMO0059,Demo Employee 059,Assembly,CL,28/04/2026,28/04/2026,1,Approved,Casual leave application
+DEMO0009,Demo Employee 009,Assembly,CL,30/04/2026,30/04/2026,1,Approved,Casual leave application
+DEMO0037,Demo Employee 037,Maintenance,Festival Leave,30/04/2026,02/05/2026,2,Approved,Festival vacation request
+DEMO0048,Demo Employee 048,Maintenance,SL,30/04/2026,30/04/2026,1,Approved,Medical certificate submitted
+DEMO0034,Demo Employee 034,Assembly,Unauthorised Absence,02/05/2026,02/05/2026,1,Rejected,No approved leave application
+DEMO0029,Demo Employee 029,Human Resources,CL,04/05/2026,05/05/2026,2,Approved,Casual leave application
+DEMO0049,Demo Employee 049,Quality,Festival Leave,04/05/2026,05/05/2026,2,Approved,Pooja leave request
+DEMO0051,Demo Employee 051,Quality,Festival Leave,04/05/2026,05/05/2026,2,Approved,Festival vacation request
+DEMO0015,Demo Employee 015,Quality,CL,06/05/2026,06/05/2026,1,Approved,Casual leave application
+DEMO0035,Demo Employee 035,Maintenance,SL,07/05/2026,07/05/2026,1,Approved,Medical certificate submitted
+DEMO0041,Demo Employee 041,Assembly,PL,07/05/2026,15/05/2026,8,Approved,Planned annual leave
+DEMO0036,Demo Employee 036,Paint Shop,SL,08/05/2026,08/05/2026,1,Approved,Medical certificate submitted
+DEMO0039,Demo Employee 039,Paint Shop,PL,08/05/2026,16/05/2026,8,Approved,Planned annual leave
+DEMO0017,Demo Employee 017,Assembly,,09/05/2026,09/05/2026,1,Pending,
+DEMO0051,Demo Employee 051,Quality,SL,09/05/2026,11/05/2026,2,Approved,Reported unwell
+DEMO0058,Demo Employee 058,Quality,PL,09/05/2026,15/05/2026,6,Approved,Planned annual leave
+DEMO0026,Demo Employee 026,Quality,CL,11/05/2026,11/05/2026,1,Approved,Casual leave application
+DEMO0012,Demo Employee 012,Paint Shop,Unauthorised Absence,12/05/2026,13/05/2026,2,Rejected,No approved leave application
+DEMO0026,Demo Employee 026,Quality,Unauthorised Absence,13/05/2026,13/05/2026,1,Rejected,No approved leave application
+DEMO0007,Demo Employee 007,Maintenance,CL,15/05/2026,15/05/2026,1,Approved,Casual leave application
+DEMO0034,Demo Employee 034,Assembly,Emergency,15/05/2026,15/05/2026,1,Approved,Urgent matter reported
+DEMO0060,Demo Employee 060,Paint Shop,CL,15/05/2026,15/05/2026,1,Approved,Casual leave application
+DEMO0043,Demo Employee 043,Maintenance,LWP,16/05/2026,25/05/2026,8,Approved,Leave without pay request
+DEMO0039,Demo Employee 039,Paint Shop,Personal,18/05/2026,18/05/2026,1,Approved,Personal work
+DEMO0042,Demo Employee 042,Quality,CL,18/05/2026,18/05/2026,1,Approved,Casual leave application
+DEMO0049,Demo Employee 049,Quality,Unauthorised Absence,18/05/2026,18/05/2026,1,Rejected,No approved leave application
+DEMO0060,Demo Employee 060,Paint Shop,Festival Leave,18/05/2026,20/05/2026,3,Approved,Festival vacation request
+DEMO0016,Demo Employee 016,Assembly,SL,19/05/2026,20/05/2026,2,Approved,Medical certificate submitted
+DEMO0001,Demo Employee 001,Logistics,,20/05/2026,20/05/2026,1,Pending,
+DEMO0018,Demo Employee 018,Engineering,PL,20/05/2026,28/05/2026,8,Approved,Planned annual leave
+DEMO0024,Demo Employee 024,Paint Shop,CL,20/05/2026,20/05/2026,1,Approved,Casual leave application
+DEMO0048,Demo Employee 048,Maintenance,SL,20/05/2026,21/05/2026,2,Approved,Reported unwell
+DEMO0009,Demo Employee 009,Assembly,PL,22/05/2026,28/05/2026,6,Approved,Planned annual leave
+DEMO0013,Demo Employee 013,Maintenance,CL,22/05/2026,23/05/2026,2,Approved,Casual leave application
+DEMO0003,Demo Employee 003,Body Shop,Festival Leave,25/05/2026,26/05/2026,2,Approved,Pooja leave request
+DEMO0056,Demo Employee 056,Maintenance,CL,25/05/2026,26/05/2026,2,Approved,Casual leave application
+DEMO0013,Demo Employee 013,Maintenance,PL,26/05/2026,05/06/2026,10,Approved,Planned annual leave
+DEMO0034,Demo Employee 034,Assembly,CL,26/05/2026,26/05/2026,1,Approved,Casual leave application
+DEMO0049,Demo Employee 049,Quality,,26/05/2026,27/05/2026,2,Pending,
+DEMO0001,Demo Employee 001,Logistics,Unauthorised Absence,27/05/2026,27/05/2026,1,Rejected,No approved leave application
+DEMO0012,Demo Employee 012,Paint Shop,Festival Leave,27/05/2026,30/05/2026,4,Approved,Pooja leave request
+DEMO0029,Demo Employee 029,Human Resources,CL,27/05/2026,27/05/2026,1,Approved,Casual leave application
+DEMO0042,Demo Employee 042,Quality,,27/05/2026,27/05/2026,1,Pending,
+DEMO0057,Demo Employee 057,Quality,Festival Leave,27/05/2026,29/05/2026,3,Approved,Pooja leave request
+DEMO0001,Demo Employee 001,Logistics,Festival Leave,28/05/2026,28/05/2026,1,Approved,Festival vacation request
+DEMO0003,Demo Employee 003,Body Shop,,28/05/2026,28/05/2026,1,Pending,
+DEMO0016,Demo Employee 016,Assembly,CL,28/05/2026,29/05/2026,2,Approved,Casual leave application
+DEMO0039,Demo Employee 039,Paint Shop,CL,28/05/2026,28/05/2026,1,Approved,Casual leave application
+DEMO0045,Demo Employee 045,Quality,SL,28/05/2026,30/05/2026,3,Approved,Reported unwell
+DEMO0055,Demo Employee 055,Body Shop,SL,28/05/2026,28/05/2026,1,Approved,Reported unwell
+DEMO0017,Demo Employee 017,Assembly,Special Leave,29/05/2026,09/06/2026,10,Approved,Official or special leave
+DEMO0024,Demo Employee 024,Paint Shop,Emergency,29/05/2026,30/05/2026,2,Approved,Urgent matter reported
+DEMO0052,Demo Employee 052,Engineering,,29/05/2026,30/05/2026,2,Pending,
+DEMO0060,Demo Employee 060,Paint Shop,,29/05/2026,29/05/2026,1,Pending,
+DEMO0029,Demo Employee 029,Human Resources,CL,30/05/2026,30/05/2026,1,Approved,Casual leave application
+DEMO0042,Demo Employee 042,Quality,LWP,30/05/2026,01/06/2026,2,Approved,Leave without pay request
+DEMO0005,Demo Employee 005,Quality,Unauthorised Absence,02/06/2026,02/06/2026,1,Rejected,No approved leave application
+DEMO0022,Demo Employee 022,Maintenance,PL,02/06/2026,10/06/2026,8,Approved,Planned annual leave
+DEMO0035,Demo Employee 035,Maintenance,LWP,02/06/2026,10/06/2026,8,Approved,Leave without pay request
+DEMO0047,Demo Employee 047,Paint Shop,,02/06/2026,02/06/2026,1,Pending,
+DEMO0056,Demo Employee 056,Maintenance,SL,03/06/2026,05/06/2026,3,Approved,Medical certificate submitted
+DEMO0048,Demo Employee 048,Maintenance,,05/06/2026,06/06/2026,2,Pending,
+DEMO0013,Demo Employee 013,Maintenance,CL,06/06/2026,08/06/2026,2,Approved,Casual leave application
+DEMO0040,Demo Employee 040,Logistics,CL,06/06/2026,06/06/2026,1,Approved,Casual leave application
+DEMO0047,Demo Employee 047,Paint Shop,Personal,06/06/2026,06/06/2026,1,Approved,Personal work
+DEMO0054,Demo Employee 054,Logistics,SL,06/06/2026,09/06/2026,3,Approved,Reported unwell
+DEMO0025,Demo Employee 025,Quality,CL,08/06/2026,08/06/2026,1,Approved,Casual leave application
+DEMO0036,Demo Employee 036,Paint Shop,Special Leave,08/06/2026,18/06/2026,10,Approved,Official or special leave
+DEMO0040,Demo Employee 040,Logistics,SL,08/06/2026,09/06/2026,2,Approved,Reported unwell
+DEMO0011,Demo Employee 011,Assembly,SL,10/06/2026,10/06/2026,1,Approved,Medical certificate submitted
+DEMO0025,Demo Employee 025,Quality,LWP,10/06/2026,18/06/2026,8,Approved,Leave without pay request
+DEMO0056,Demo Employee 056,Maintenance,SL,10/06/2026,15/06/2026,5,Approved,Medical certificate submitted
+DEMO0039,Demo Employee 039,Paint Shop,SL,12/06/2026,17/06/2026,5,Approved,Medical certificate submitted
+DEMO0047,Demo Employee 047,Paint Shop,,13/06/2026,13/06/2026,1,Pending,
+DEMO0017,Demo Employee 017,Assembly,SL,15/06/2026,16/06/2026,2,Approved,Medical certificate submitted
+DEMO0042,Demo Employee 042,Quality,CL,15/06/2026,15/06/2026,1,Approved,Casual leave application
+DEMO0033,Demo Employee 033,Assembly,Unauthorised Absence,17/06/2026,18/06/2026,2,Rejected,No approved leave application
+DEMO0011,Demo Employee 011,Assembly,CL,18/06/2026,18/06/2026,1,Approved,Casual leave application
+DEMO0031,Demo Employee 031,Paint Shop,LWP,18/06/2026,26/06/2026,8,Approved,Leave without pay request
+DEMO0002,Demo Employee 002,Assembly,PL,19/06/2026,30/06/2026,10,Approved,Planned annual leave
+DEMO0006,Demo Employee 006,Maintenance,SL,19/06/2026,22/06/2026,3,Approved,Medical certificate submitted
+DEMO0039,Demo Employee 039,Paint Shop,SL,19/06/2026,22/06/2026,3,Approved,Medical certificate submitted
+DEMO0012,Demo Employee 012,Paint Shop,SL,22/06/2026,22/06/2026,1,Approved,Medical certificate submitted
+DEMO0030,Demo Employee 030,Paint Shop,SL,22/06/2026,23/06/2026,2,Approved,Reported unwell
+DEMO0037,Demo Employee 037,Maintenance,Special Leave,22/06/2026,23/06/2026,2,Approved,Official or special leave
+DEMO0050,Demo Employee 050,Body Shop,CL,22/06/2026,22/06/2026,1,Approved,Casual leave application
+DEMO0009,Demo Employee 009,Assembly,Festival Leave,23/06/2026,24/06/2026,2,Approved,Festival vacation request
+DEMO0014,Demo Employee 014,Paint Shop,Personal,24/06/2026,24/06/2026,1,Approved,Personal work
+DEMO0032,Demo Employee 032,Maintenance,Festival Leave,24/06/2026,26/06/2026,3,Approved,Pooja leave request
+DEMO0040,Demo Employee 040,Logistics,SL,24/06/2026,25/06/2026,2,Approved,Reported unwell
+DEMO0049,Demo Employee 049,Quality,CL,24/06/2026,24/06/2026,1,Approved,Casual leave application
+DEMO0059,Demo Employee 059,Assembly,Unauthorised Absence,24/06/2026,24/06/2026,1,Rejected,No approved leave application
+DEMO0060,Demo Employee 060,Paint Shop,CL,24/06/2026,24/06/2026,1,Approved,Casual leave application
+DEMO0006,Demo Employee 006,Maintenance,,25/06/2026,25/06/2026,1,Pending,
+DEMO0012,Demo Employee 012,Paint Shop,Festival Leave,25/06/2026,26/06/2026,2,Approved,Festival vacation request
+DEMO0019,Demo Employee 019,Assembly,CL,25/06/2026,25/06/2026,1,Approved,Casual leave application
+DEMO0024,Demo Employee 024,Paint Shop,CL,25/06/2026,25/06/2026,1,Approved,Casual leave application
+DEMO0048,Demo Employee 048,Maintenance,Festival Leave,25/06/2026,29/06/2026,4,Approved,Pooja leave request
+DEMO0039,Demo Employee 039,Paint Shop,Personal,26/06/2026,27/06/2026,2,Approved,Personal work
+DEMO0043,Demo Employee 043,Maintenance,CL,26/06/2026,26/06/2026,1,Approved,Casual leave application
+DEMO0053,Demo Employee 053,Assembly,SL,26/06/2026,26/06/2026,1,Approved,Reported unwell
+DEMO0056,Demo Employee 056,Maintenance,CL,27/06/2026,27/06/2026,1,Approved,Casual leave application
+DEMO0001,Demo Employee 001,Logistics,Unauthorised Absence,29/06/2026,29/06/2026,1,Rejected,No approved leave application
+DEMO0040,Demo Employee 040,Logistics,Festival Leave,29/06/2026,30/06/2026,2,Approved,Pooja leave request
+DEMO0055,Demo Employee 055,Body Shop,PL,29/06/2026,04/07/2026,6,Approved,Planned annual leave
+DEMO0037,Demo Employee 037,Maintenance,SL,30/06/2026,01/07/2026,2,Approved,Medical certificate submitted
+DEMO0054,Demo Employee 054,Logistics,SL,30/06/2026,30/06/2026,1,Approved,Reported unwell
+DEMO0057,Demo Employee 057,Quality,CL,30/06/2026,30/06/2026,1,Approved,Casual leave application
+DEMO0012,Demo Employee 012,Paint Shop,Special Leave,01/07/2026,06/07/2026,5,Approved,Official or special leave
+DEMO0017,Demo Employee 017,Assembly,CL,01/07/2026,01/07/2026,1,Approved,Casual leave application
+DEMO0027,Demo Employee 027,Assembly,Festival Leave,01/07/2026,04/07/2026,4,Approved,Pooja leave request
+DEMO0051,Demo Employee 051,Quality,SL,01/07/2026,06/07/2026,5,Approved,Reported unwell
+DEMO0059,Demo Employee 059,Assembly,PL,01/07/2026,11/07/2026,10,Approved,Planned annual leave
+DEMO0011,Demo Employee 011,Assembly,CL,04/07/2026,06/07/2026,2,Approved,Casual leave application
+DEMO0006,Demo Employee 006,Maintenance,SL,07/07/2026,07/07/2026,1,Approved,Reported unwell
+DEMO0012,Demo Employee 012,Paint Shop,LWP,07/07/2026,08/07/2026,2,Approved,Leave without pay request
+DEMO0030,Demo Employee 030,Paint Shop,CL,07/07/2026,07/07/2026,1,Approved,Casual leave application
+DEMO0035,Demo Employee 035,Maintenance,Emergency,08/07/2026,09/07/2026,2,Approved,Urgent matter reported
+DEMO0040,Demo Employee 040,Logistics,,08/07/2026,09/07/2026,2,Pending,
+DEMO0034,Demo Employee 034,Assembly,SL,09/07/2026,14/07/2026,5,Approved,Medical certificate submitted
+DEMO0039,Demo Employee 039,Paint Shop,CL,09/07/2026,10/07/2026,2,Approved,Casual leave application
+DEMO0029,Demo Employee 029,Human Resources,SL,10/07/2026,15/07/2026,5,Approved,Reported unwell
+DEMO0049,Demo Employee 049,Quality,CL,10/07/2026,10/07/2026,1,Approved,Casual leave application
+DEMO0045,Demo Employee 045,Quality,,11/07/2026,13/07/2026,2,Pending,
+DEMO0006,Demo Employee 006,Maintenance,CL,13/07/2026,13/07/2026,1,Approved,Casual leave application
+DEMO0008,Demo Employee 008,Body Shop,SL,13/07/2026,13/07/2026,1,Approved,Reported unwell
+DEMO0014,Demo Employee 014,Paint Shop,CL,13/07/2026,13/07/2026,1,Approved,Casual leave application
+DEMO0049,Demo Employee 049,Quality,SL,13/07/2026,17/07/2026,5,Approved,Medical certificate submitted
+DEMO0016,Demo Employee 016,Assembly,CL,15/07/2026,15/07/2026,1,Approved,Casual leave application
+DEMO0006,Demo Employee 006,Maintenance,SL,16/07/2026,18/07/2026,3,Approved,Reported unwell
+DEMO0048,Demo Employee 048,Maintenance,Festival Leave,18/07/2026,20/07/2026,2,Approved,Festival vacation request
+DEMO0017,Demo Employee 017,Assembly,CL,20/07/2026,20/07/2026,1,Approved,Casual leave application
+DEMO0012,Demo Employee 012,Paint Shop,SL,21/07/2026,22/07/2026,2,Approved,Medical certificate submitted
+DEMO0015,Demo Employee 015,Quality,Emergency,21/07/2026,22/07/2026,2,Approved,Urgent matter reported
+DEMO0019,Demo Employee 019,Assembly,SL,21/07/2026,21/07/2026,1,Approved,Reported unwell
+DEMO0027,Demo Employee 027,Assembly,SL,21/07/2026,22/07/2026,2,Approved,Medical certificate submitted
+DEMO0037,Demo Employee 037,Maintenance,Personal,22/07/2026,23/07/2026,2,Approved,Personal work
+DEMO0057,Demo Employee 057,Quality,CL,23/07/2026,23/07/2026,1,Approved,Casual leave application
+DEMO0010,Demo Employee 010,Body Shop,Emergency,24/07/2026,27/07/2026,3,Approved,Urgent matter reported
+DEMO0054,Demo Employee 054,Logistics,,24/07/2026,24/07/2026,1,Pending,
+DEMO0056,Demo Employee 056,Maintenance,SL,24/07/2026,24/07/2026,1,Approved,Reported unwell
+DEMO0026,Demo Employee 026,Quality,SL,27/07/2026,27/07/2026,1,Approved,Medical certificate submitted
+DEMO0002,Demo Employee 002,Assembly,Emergency,28/07/2026,29/07/2026,2,Approved,Urgent matter reported
+DEMO0031,Demo Employee 031,Paint Shop,PL,28/07/2026,07/08/2026,10,Approved,Planned annual leave
+DEMO0026,Demo Employee 026,Quality,CL,29/07/2026,29/07/2026,1,Approved,Casual leave application
+DEMO0038,Demo Employee 038,Quality,SL,29/07/2026,29/07/2026,1,Approved,Reported unwell
+DEMO0058,Demo Employee 058,Quality,CL,29/07/2026,29/07/2026,1,Approved,Casual leave application
+DEMO0046,Demo Employee 046,Assembly,PL,30/07/2026,05/08/2026,6,Approved,Planned annual leave
+DEMO0050,Demo Employee 050,Body Shop,PL,30/07/2026,01/08/2026,3,Approved,Planned annual leave
+DEMO0058,Demo Employee 058,Quality,Personal,30/07/2026,30/07/2026,1,Approved,Personal work
+DEMO0020,Demo Employee 020,Body Shop,CL,01/08/2026,01/08/2026,1,Approved,Casual leave application
+DEMO0041,Demo Employee 041,Assembly,SL,01/08/2026,04/08/2026,3,Approved,Reported unwell
+DEMO0047,Demo Employee 047,Paint Shop,SL,01/08/2026,03/08/2026,2,Approved,Reported unwell
+DEMO0035,Demo Employee 035,Maintenance,CL,03/08/2026,03/08/2026,1,Approved,Casual leave application
+DEMO0042,Demo Employee 042,Quality,SL,03/08/2026,05/08/2026,3,Approved,Medical certificate submitted
+DEMO0038,Demo Employee 038,Quality,CL,04/08/2026,04/08/2026,1,Approved,Casual leave application
+DEMO0010,Demo Employee 010,Body Shop,,05/08/2026,05/08/2026,1,Pending,
+DEMO0035,Demo Employee 035,Maintenance,SL,05/08/2026,06/08/2026,2,Approved,Medical certificate submitted
+DEMO0044,Demo Employee 044,Body Shop,CL,05/08/2026,05/08/2026,1,Approved,Casual leave application
+DEMO0054,Demo Employee 054,Logistics,SL,05/08/2026,06/08/2026,2,Approved,Medical certificate submitted
+DEMO0019,Demo Employee 019,Assembly,CL,06/08/2026,07/08/2026,2,Approved,Casual leave application
+DEMO0056,Demo Employee 056,Maintenance,LWP,06/08/2026,08/08/2026,3,Approved,Leave without pay request
+DEMO0058,Demo Employee 058,Quality,SL,06/08/2026,08/08/2026,3,Approved,Reported unwell
+DEMO0005,Demo Employee 005,Quality,PL,07/08/2026,13/08/2026,6,Approved,Planned annual leave
+DEMO0027,Demo Employee 027,Assembly,SL,07/08/2026,07/08/2026,1,Approved,Medical certificate submitted
+DEMO0049,Demo Employee 049,Quality,Personal,07/08/2026,07/08/2026,1,Approved,Personal work
+DEMO0020,Demo Employee 020,Body Shop,PL,08/08/2026,12/08/2026,4,Approved,Planned annual leave
+DEMO0041,Demo Employee 041,Assembly,PL,10/08/2026,12/08/2026,3,Approved,Planned annual leave
+DEMO0031,Demo Employee 031,Paint Shop,SL,11/08/2026,11/08/2026,1,Approved,Medical certificate submitted
+DEMO0046,Demo Employee 046,Assembly,SL,11/08/2026,12/08/2026,2,Approved,Reported unwell
+DEMO0013,Demo Employee 013,Maintenance,SL,12/08/2026,13/08/2026,2,Approved,Medical certificate submitted
+DEMO0056,Demo Employee 056,Maintenance,SL,12/08/2026,12/08/2026,1,Approved,Medical certificate submitted
+DEMO0020,Demo Employee 020,Body Shop,SL,13/08/2026,17/08/2026,3,Approved,Reported unwell
+DEMO0023,Demo Employee 023,Quality,Emergency,13/08/2026,14/08/2026,2,Approved,Urgent matter reported
+DEMO0007,Demo Employee 007,Maintenance,Unauthorised Absence,14/08/2026,14/08/2026,1,Rejected,No approved leave application
+DEMO0021,Demo Employee 021,Body Shop,CL,17/08/2026,17/08/2026,1,Approved,Casual leave application
+DEMO0057,Demo Employee 057,Quality,SL,17/08/2026,19/08/2026,3,Approved,Medical certificate submitted
+DEMO0040,Demo Employee 040,Logistics,CL,18/08/2026,18/08/2026,1,Approved,Casual leave application
+DEMO0042,Demo Employee 042,Quality,SL,18/08/2026,19/08/2026,2,Approved,Reported unwell
+DEMO0013,Demo Employee 013,Maintenance,,19/08/2026,19/08/2026,1,Pending,
+DEMO0034,Demo Employee 034,Assembly,CL,19/08/2026,19/08/2026,1,Approved,Casual leave application
+DEMO0045,Demo Employee 045,Quality,SL,19/08/2026,24/08/2026,5,Approved,Reported unwell
+DEMO0027,Demo Employee 027,Assembly,SL,20/08/2026,22/08/2026,3,Approved,Reported unwell
+DEMO0032,Demo Employee 032,Maintenance,PL,20/08/2026,31/08/2026,10,Approved,Planned annual leave
+DEMO0006,Demo Employee 006,Maintenance,SL,21/08/2026,21/08/2026,1,Approved,Medical certificate submitted
+DEMO0049,Demo Employee 049,Quality,Emergency,21/08/2026,21/08/2026,1,Approved,Urgent matter reported
+DEMO0005,Demo Employee 005,Quality,SL,22/08/2026,22/08/2026,1,Approved,Reported unwell
+DEMO0026,Demo Employee 026,Quality,SL,22/08/2026,24/08/2026,2,Approved,Medical certificate submitted
+DEMO0041,Demo Employee 041,Assembly,,25/08/2026,26/08/2026,2,Pending,
+DEMO0019,Demo Employee 019,Assembly,SL,26/08/2026,26/08/2026,1,Approved,Reported unwell
+DEMO0020,Demo Employee 020,Body Shop,Festival Leave,26/08/2026,26/08/2026,1,Approved,Pooja leave request
+DEMO0022,Demo Employee 022,Maintenance,Personal,26/08/2026,27/08/2026,2,Approved,Personal work
+DEMO0055,Demo Employee 055,Body Shop,PL,26/08/2026,28/08/2026,3,Approved,Planned annual leave
+DEMO0012,Demo Employee 012,Paint Shop,SL,27/08/2026,27/08/2026,1,Approved,Reported unwell
+DEMO0005,Demo Employee 005,Quality,CL,29/08/2026,29/08/2026,1,Approved,Casual leave application
+DEMO0041,Demo Employee 041,Assembly,Festival Leave,29/08/2026,02/09/2026,4,Approved,Pooja leave request
+DEMO0051,Demo Employee 051,Quality,SL,29/08/2026,31/08/2026,2,Approved,Reported unwell
+DEMO0036,Demo Employee 036,Paint Shop,Festival Leave,01/09/2026,02/09/2026,2,Approved,Festival vacation request
+DEMO0006,Demo Employee 006,Maintenance,Festival Leave,02/09/2026,05/09/2026,4,Approved,Pooja leave request
+DEMO0043,Demo Employee 043,Maintenance,Personal,02/09/2026,03/09/2026,2,Approved,Personal work
+DEMO0052,Demo Employee 052,Engineering,SL,02/09/2026,03/09/2026,2,Approved,Medical certificate submitted
+DEMO0040,Demo Employee 040,Logistics,Personal,03/09/2026,03/09/2026,1,Approved,Personal work
+DEMO0050,Demo Employee 050,Body Shop,SL,03/09/2026,05/09/2026,3,Approved,Medical certificate submitted
+DEMO0051,Demo Employee 051,Quality,CL,03/09/2026,03/09/2026,1,Approved,Casual leave application
+DEMO0002,Demo Employee 002,Assembly,Festival Leave,04/09/2026,05/09/2026,2,Approved,Festival vacation request
+DEMO0004,Demo Employee 004,Body Shop,,04/09/2026,05/09/2026,2,Pending,
+DEMO0040,Demo Employee 040,Logistics,CL,05/09/2026,07/09/2026,2,Approved,Casual leave application
+DEMO0054,Demo Employee 054,Logistics,CL,05/09/2026,07/09/2026,2,Approved,Casual leave application
+DEMO0034,Demo Employee 034,Assembly,SL,07/09/2026,11/09/2026,5,Approved,Medical certificate submitted
+DEMO0044,Demo Employee 044,Body Shop,Festival Leave,07/09/2026,07/09/2026,1,Approved,Festival vacation request
+DEMO0004,Demo Employee 004,Body Shop,SL,09/09/2026,14/09/2026,5,Approved,Medical certificate submitted
+DEMO0028,Demo Employee 028,Paint Shop,CL,10/09/2026,11/09/2026,2,Approved,Casual leave application
+DEMO0038,Demo Employee 038,Quality,SL,11/09/2026,16/09/2026,5,Approved,Medical certificate submitted
+DEMO0042,Demo Employee 042,Quality,SL,11/09/2026,12/09/2026,2,Approved,Medical certificate submitted
+DEMO0025,Demo Employee 025,Quality,SL,12/09/2026,12/09/2026,1,Approved,Medical certificate submitted
+DEMO0052,Demo Employee 052,Engineering,Special Leave,12/09/2026,12/09/2026,1,Approved,Official or special leave
+DEMO0010,Demo Employee 010,Body Shop,Emergency,14/09/2026,15/09/2026,2,Approved,Urgent matter reported
+DEMO0044,Demo Employee 044,Body Shop,CL,14/09/2026,14/09/2026,1,Approved,Casual leave application
+DEMO0040,Demo Employee 040,Logistics,SL,15/09/2026,17/09/2026,3,Approved,Medical certificate submitted
+DEMO0041,Demo Employee 041,Assembly,Personal,15/09/2026,15/09/2026,1,Approved,Personal work
+DEMO0001,Demo Employee 001,Logistics,CL,16/09/2026,17/09/2026,2,Approved,Casual leave application
+DEMO0033,Demo Employee 033,Assembly,SL,16/09/2026,17/09/2026,2,Approved,Reported unwell
+DEMO0043,Demo Employee 043,Maintenance,CL,16/09/2026,16/09/2026,1,Approved,Casual leave application
+DEMO0011,Demo Employee 011,Assembly,PL,18/09/2026,22/09/2026,4,Approved,Planned annual leave
+DEMO0060,Demo Employee 060,Paint Shop,SL,18/09/2026,18/09/2026,1,Approved,Medical certificate submitted
+DEMO0044,Demo Employee 044,Body Shop,CL,19/09/2026,19/09/2026,1,Approved,Casual leave application
+DEMO0009,Demo Employee 009,Assembly,CL,22/09/2026,22/09/2026,1,Approved,Casual leave application
+DEMO0010,Demo Employee 010,Body Shop,Special Leave,22/09/2026,03/10/2026,10,Approved,Official or special leave
+DEMO0031,Demo Employee 031,Paint Shop,SL,22/09/2026,23/09/2026,2,Approved,Reported unwell
+DEMO0033,Demo Employee 033,Assembly,LWP,23/09/2026,25/09/2026,3,Approved,Leave without pay request
+DEMO0003,Demo Employee 003,Body Shop,Personal,24/09/2026,24/09/2026,1,Approved,Personal work
+DEMO0047,Demo Employee 047,Paint Shop,SL,25/09/2026,28/09/2026,3,Approved,Reported unwell
+DEMO0051,Demo Employee 051,Quality,Personal,25/09/2026,25/09/2026,1,Approved,Personal work
+DEMO0017,Demo Employee 017,Assembly,CL,28/09/2026,28/09/2026,1,Approved,Casual leave application
+DEMO0046,Demo Employee 046,Assembly,CL,28/09/2026,28/09/2026,1,Approved,Casual leave application
+DEMO0057,Demo Employee 057,Quality,SL,28/09/2026,29/09/2026,2,Approved,Reported unwell
+DEMO0059,Demo Employee 059,Assembly,Personal,28/09/2026,29/09/2026,2,Approved,Personal work
+DEMO0011,Demo Employee 011,Assembly,CL,29/09/2026,30/09/2026,2,Approved,Casual leave application
+DEMO0035,Demo Employee 035,Maintenance,SL,29/09/2026,30/09/2026,2,Approved,Reported unwell
+DEMO0052,Demo Employee 052,Engineering,Personal,01/10/2026,01/10/2026,1,Approved,Personal work
+DEMO0003,Demo Employee 003,Body Shop,,03/10/2026,03/10/2026,1,Pending,
+DEMO0043,Demo Employee 043,Maintenance,CL,03/10/2026,03/10/2026,1,Approved,Casual leave application
+DEMO0035,Demo Employee 035,Maintenance,LWP,05/10/2026,07/10/2026,3,Approved,Leave without pay request
+DEMO0001,Demo Employee 001,Logistics,CL,07/10/2026,07/10/2026,1,Approved,Casual leave application
+DEMO0021,Demo Employee 021,Body Shop,SL,07/10/2026,07/10/2026,1,Approved,Medical certificate submitted
+DEMO0037,Demo Employee 037,Maintenance,Emergency,07/10/2026,07/10/2026,1,Approved,Urgent matter reported
+DEMO0016,Demo Employee 016,Assembly,,08/10/2026,08/10/2026,1,Pending,
+DEMO0023,Demo Employee 023,Quality,CL,08/10/2026,08/10/2026,1,Approved,Casual leave application
+DEMO0005,Demo Employee 005,Quality,CL,09/10/2026,10/10/2026,2,Approved,Casual leave application
+DEMO0006,Demo Employee 006,Maintenance,PL,09/10/2026,15/10/2026,6,Approved,Planned annual leave
+DEMO0015,Demo Employee 015,Quality,PL,09/10/2026,12/10/2026,3,Approved,Planned annual leave
+DEMO0017,Demo Employee 017,Assembly,SL,09/10/2026,10/10/2026,2,Approved,Medical certificate submitted
+DEMO0028,Demo Employee 028,Paint Shop,CL,09/10/2026,09/10/2026,1,Approved,Casual leave application
+DEMO0050,Demo Employee 050,Body Shop,Festival Leave,09/10/2026,09/10/2026,1,Approved,Pooja leave request
+DEMO0012,Demo Employee 012,Paint Shop,CL,10/10/2026,10/10/2026,1,Approved,Casual leave application
+DEMO0013,Demo Employee 013,Maintenance,Emergency,10/10/2026,12/10/2026,2,Approved,Urgent matter reported
+DEMO0028,Demo Employee 028,Paint Shop,,12/10/2026,13/10/2026,2,Pending,
+DEMO0015,Demo Employee 015,Quality,LWP,13/10/2026,21/10/2026,8,Approved,Leave without pay request
+DEMO0021,Demo Employee 021,Body Shop,CL,13/10/2026,13/10/2026,1,Approved,Casual leave application
+DEMO0034,Demo Employee 034,Assembly,SL,13/10/2026,14/10/2026,2,Approved,Reported unwell
+DEMO0043,Demo Employee 043,Maintenance,Festival Leave,14/10/2026,16/10/2026,3,Approved,Festival vacation request
+DEMO0025,Demo Employee 025,Quality,SL,15/10/2026,16/10/2026,2,Approved,Medical certificate submitted
+DEMO0031,Demo Employee 031,Paint Shop,Personal,15/10/2026,15/10/2026,1,Approved,Personal work
+DEMO0032,Demo Employee 032,Maintenance,CL,15/10/2026,15/10/2026,1,Approved,Casual leave application
+DEMO0017,Demo Employee 017,Assembly,CL,16/10/2026,16/10/2026,1,Approved,Casual leave application
+DEMO0013,Demo Employee 013,Maintenance,PL,17/10/2026,28/10/2026,10,Approved,Planned annual leave
+DEMO0025,Demo Employee 025,Quality,Festival Leave,17/10/2026,19/10/2026,2,Approved,Pooja leave request
+DEMO0052,Demo Employee 052,Engineering,SL,17/10/2026,17/10/2026,1,Approved,Medical certificate submitted
+DEMO0034,Demo Employee 034,Assembly,Festival Leave,19/10/2026,22/10/2026,4,Approved,Pooja leave request
+DEMO0041,Demo Employee 041,Assembly,Emergency,19/10/2026,19/10/2026,1,Approved,Urgent matter reported
+DEMO0046,Demo Employee 046,Assembly,PL,19/10/2026,24/10/2026,6,Approved,Planned annual leave
+DEMO0003,Demo Employee 003,Body Shop,Emergency,20/10/2026,20/10/2026,1,Approved,Urgent matter reported
+DEMO0016,Demo Employee 016,Assembly,CL,21/10/2026,22/10/2026,2,Approved,Casual leave application
+DEMO0023,Demo Employee 023,Quality,Festival Leave,22/10/2026,26/10/2026,4,Approved,Pooja leave request
+DEMO0025,Demo Employee 025,Quality,SL,22/10/2026,27/10/2026,5,Approved,Reported unwell
+DEMO0040,Demo Employee 040,Logistics,SL,23/10/2026,26/10/2026,3,Approved,Medical certificate submitted
+DEMO0024,Demo Employee 024,Paint Shop,CL,24/10/2026,24/10/2026,1,Approved,Casual leave application
+DEMO0037,Demo Employee 037,Maintenance,CL,24/10/2026,24/10/2026,1,Approved,Casual leave application
+DEMO0050,Demo Employee 050,Body Shop,SL,24/10/2026,29/10/2026,5,Approved,Medical certificate submitted
+DEMO0056,Demo Employee 056,Maintenance,SL,24/10/2026,29/10/2026,5,Approved,Reported unwell
+DEMO0007,Demo Employee 007,Maintenance,Personal,27/10/2026,27/10/2026,1,Approved,Personal work
+DEMO0010,Demo Employee 010,Body Shop,CL,27/10/2026,27/10/2026,1,Approved,Casual leave application
+DEMO0020,Demo Employee 020,Body Shop,PL,28/10/2026,03/11/2026,6,Approved,Planned annual leave
+DEMO0021,Demo Employee 021,Body Shop,Emergency,29/10/2026,31/10/2026,3,Approved,Urgent matter reported
+DEMO0039,Demo Employee 039,Paint Shop,Unauthorised Absence,30/10/2026,31/10/2026,2,Rejected,No approved leave application
+DEMO0005,Demo Employee 005,Quality,CL,31/10/2026,31/10/2026,1,Approved,Casual leave application
+DEMO0014,Demo Employee 014,Paint Shop,CL,31/10/2026,31/10/2026,1,Approved,Casual leave application
+DEMO0015,Demo Employee 015,Quality,Personal,31/10/2026,31/10/2026,1,Approved,Personal work
+DEMO0022,Demo Employee 022,Maintenance,SL,31/10/2026,31/10/2026,1,Approved,Reported unwell
+DEMO0024,Demo Employee 024,Paint Shop,CL,31/10/2026,31/10/2026,1,Approved,Casual leave application
+DEMO0050,Demo Employee 050,Body Shop,CL,02/11/2026,03/11/2026,2,Approved,Casual leave application
+DEMO0051,Demo Employee 051,Quality,CL,02/11/2026,03/11/2026,2,Approved,Casual leave application
+DEMO0048,Demo Employee 048,Maintenance,Personal,03/11/2026,04/11/2026,2,Approved,Personal work
+DEMO0022,Demo Employee 022,Maintenance,SL,04/11/2026,05/11/2026,2,Approved,Medical certificate submitted
+DEMO0033,Demo Employee 033,Assembly,CL,04/11/2026,04/11/2026,1,Approved,Casual leave application
+DEMO0038,Demo Employee 038,Quality,PL,04/11/2026,12/11/2026,8,Approved,Planned annual leave
+DEMO0049,Demo Employee 049,Quality,Special Leave,04/11/2026,14/11/2026,10,Approved,Official or special leave
+DEMO0012,Demo Employee 012,Paint Shop,Festival Leave,05/11/2026,06/11/2026,2,Approved,Pooja leave request
+DEMO0014,Demo Employee 014,Paint Shop,Festival Leave,05/11/2026,07/11/2026,3,Approved,Festival vacation request
+DEMO0026,Demo Employee 026,Quality,Festival Leave,05/11/2026,06/11/2026,2,Approved,Pooja leave request
+DEMO0056,Demo Employee 056,Maintenance,Festival Leave,05/11/2026,07/11/2026,3,Approved,Festival vacation request
+DEMO0007,Demo Employee 007,Maintenance,PL,07/11/2026,13/11/2026,6,Approved,Planned annual leave
+DEMO0011,Demo Employee 011,Assembly,CL,07/11/2026,07/11/2026,1,Approved,Casual leave application
+DEMO0033,Demo Employee 033,Assembly,PL,07/11/2026,11/11/2026,4,Approved,Planned annual leave
+DEMO0043,Demo Employee 043,Maintenance,CL,07/11/2026,07/11/2026,1,Approved,Casual leave application
+DEMO0028,Demo Employee 028,Paint Shop,CL,09/11/2026,09/11/2026,1,Approved,Casual leave application
+DEMO0035,Demo Employee 035,Maintenance,Unauthorised Absence,09/11/2026,09/11/2026,1,Rejected,No approved leave application
+DEMO0037,Demo Employee 037,Maintenance,SL,09/11/2026,10/11/2026,2,Approved,Medical certificate submitted
+DEMO0026,Demo Employee 026,Quality,SL,10/11/2026,11/11/2026,2,Approved,Reported unwell
+DEMO0002,Demo Employee 002,Assembly,Festival Leave,11/11/2026,12/11/2026,2,Approved,Festival vacation request
+DEMO0043,Demo Employee 043,Maintenance,SL,11/11/2026,11/11/2026,1,Approved,Reported unwell
+DEMO0055,Demo Employee 055,Body Shop,Festival Leave,11/11/2026,11/11/2026,1,Approved,Pooja leave request
+DEMO0004,Demo Employee 004,Body Shop,Unauthorised Absence,12/11/2026,13/11/2026,2,Rejected,No approved leave application
+DEMO0027,Demo Employee 027,Assembly,SL,12/11/2026,17/11/2026,5,Approved,Medical certificate submitted
+DEMO0032,Demo Employee 032,Maintenance,Special Leave,13/11/2026,13/11/2026,1,Approved,Official or special leave
+DEMO0033,Demo Employee 033,Assembly,SL,13/11/2026,13/11/2026,1,Approved,Reported unwell
+DEMO0018,Demo Employee 018,Engineering,,14/11/2026,14/11/2026,1,Pending,
+DEMO0023,Demo Employee 023,Quality,SL,14/11/2026,14/11/2026,1,Approved,Reported unwell
+DEMO0036,Demo Employee 036,Paint Shop,LWP,14/11/2026,16/11/2026,2,Approved,Leave without pay request
+DEMO0024,Demo Employee 024,Paint Shop,CL,16/11/2026,16/11/2026,1,Approved,Casual leave application
+DEMO0043,Demo Employee 043,Maintenance,Festival Leave,18/11/2026,21/11/2026,4,Approved,Festival vacation request
+DEMO0005,Demo Employee 005,Quality,CL,20/11/2026,21/11/2026,2,Approved,Casual leave application
+DEMO0010,Demo Employee 010,Body Shop,Special Leave,21/11/2026,26/11/2026,5,Approved,Official or special leave
+DEMO0042,Demo Employee 042,Quality,CL,21/11/2026,23/11/2026,2,Approved,Casual leave application
+DEMO0048,Demo Employee 048,Maintenance,CL,21/11/2026,21/11/2026,1,Approved,Casual leave application
+DEMO0014,Demo Employee 014,Paint Shop,PL,23/11/2026,27/11/2026,5,Approved,Planned annual leave
+DEMO0057,Demo Employee 057,Quality,Festival Leave,23/11/2026,23/11/2026,1,Approved,Festival vacation request
+DEMO0007,Demo Employee 007,Maintenance,Festival Leave,24/11/2026,25/11/2026,2,Approved,Pooja leave request
+DEMO0024,Demo Employee 024,Paint Shop,Festival Leave,25/11/2026,25/11/2026,1,Approved,Festival vacation request
+DEMO0058,Demo Employee 058,Quality,CL,25/11/2026,25/11/2026,1,Approved,Casual leave application
+DEMO0028,Demo Employee 028,Paint Shop,Festival Leave,26/11/2026,30/11/2026,4,Approved,Pooja leave request
+DEMO0052,Demo Employee 052,Engineering,SL,26/11/2026,26/11/2026,1,Approved,Medical certificate submitted
+DEMO0046,Demo Employee 046,Assembly,CL,27/11/2026,27/11/2026,1,Approved,Casual leave application
+DEMO0031,Demo Employee 031,Paint Shop,CL,28/11/2026,28/11/2026,1,Approved,Casual leave application
+DEMO0051,Demo Employee 051,Quality,CL,28/11/2026,28/11/2026,1,Approved,Casual leave application
+DEMO0022,Demo Employee 022,Maintenance,Personal,30/11/2026,01/12/2026,2,Approved,Personal work
+DEMO0024,Demo Employee 024,Paint Shop,CL,30/11/2026,30/11/2026,1,Approved,Casual leave application
+DEMO0031,Demo Employee 031,Paint Shop,CL,30/11/2026,30/11/2026,1,Approved,Casual leave application
+DEMO0051,Demo Employee 051,Quality,CL,30/11/2026,30/11/2026,1,Approved,Casual leave application
+DEMO0024,Demo Employee 024,Paint Shop,SL,03/12/2026,05/12/2026,3,Approved,Reported unwell
+DEMO0032,Demo Employee 032,Maintenance,CL,03/12/2026,03/12/2026,1,Approved,Casual leave application
+DEMO0053,Demo Employee 053,Assembly,SL,03/12/2026,05/12/2026,3,Approved,Medical certificate submitted
+DEMO0028,Demo Employee 028,Paint Shop,Personal,04/12/2026,05/12/2026,2,Approved,Personal work
+DEMO0044,Demo Employee 044,Body Shop,CL,05/12/2026,07/12/2026,2,Approved,Casual leave application
+DEMO0007,Demo Employee 007,Maintenance,CL,07/12/2026,08/12/2026,2,Approved,Casual leave application
+DEMO0028,Demo Employee 028,Paint Shop,CL,07/12/2026,07/12/2026,1,Approved,Casual leave application
+DEMO0031,Demo Employee 031,Paint Shop,LWP,07/12/2026,11/12/2026,5,Approved,Leave without pay request
+DEMO0038,Demo Employee 038,Quality,Unauthorised Absence,07/12/2026,08/12/2026,2,Rejected,No approved leave application
+DEMO0028,Demo Employee 028,Paint Shop,PL,08/12/2026,10/12/2026,3,Approved,Planned annual leave
+DEMO0037,Demo Employee 037,Maintenance,PL,08/12/2026,12/12/2026,5,Approved,Planned annual leave
+DEMO0001,Demo Employee 001,Logistics,Personal,09/12/2026,09/12/2026,1,Approved,Personal work
+DEMO0041,Demo Employee 041,Assembly,Unauthorised Absence,09/12/2026,09/12/2026,1,Rejected,No approved leave application
+DEMO0020,Demo Employee 020,Body Shop,SL,11/12/2026,16/12/2026,5,Approved,Medical certificate submitted
+DEMO0022,Demo Employee 022,Maintenance,SL,11/12/2026,11/12/2026,1,Approved,Medical certificate submitted
+DEMO0030,Demo Employee 030,Paint Shop,PL,11/12/2026,17/12/2026,6,Approved,Planned annual leave
+DEMO0032,Demo Employee 032,Maintenance,CL,12/12/2026,14/12/2026,2,Approved,Casual leave application
+DEMO0050,Demo Employee 050,Body Shop,PL,12/12/2026,21/12/2026,8,Approved,Planned annual leave
+DEMO0008,Demo Employee 008,Body Shop,SL,14/12/2026,14/12/2026,1,Approved,Reported unwell
+DEMO0051,Demo Employee 051,Quality,Special Leave,14/12/2026,15/12/2026,2,Approved,Official or special leave

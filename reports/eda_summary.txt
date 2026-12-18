@@ -1,0 +1,48 @@
+EXPLORATORY DATA ANALYSIS
+============================================================
+
+A. REAL PUBLIC DATA (Absenteeism at work, courier company, Brazil, 2007-2010)
+Raw shape: 740 rows x 21 columns
+Cleaning log: {'raw_rows': 740, 'missing_values': 0, 'exact_duplicates': 34, 'zero_hour_rows_removed': 44, 'unknown_month_rows': 0, 'clean_rows': 662}
+Note: the 34 exact duplicates were removed as requested. The file has no record ID
+or full date, so some of them could be genuine repeat absences.
+Employees: 33
+Hours per record: median 4, mean 7.6, max 120
+
+Mapped HR categories:
+leave_category
+Sick Leave            626
+Unapproved Absence     33
+Other Leave             3
+
+Model experiment groups:
+reason_group
+Medical appointment / therapy    364
+Diagnosed illness (ICD)          262
+Unjustified absence               33
+Other / undefined                  3
+
+Records by weekday:
+Day of the week
+Mon    151
+Tue    137
+Wed    133
+Thu    112
+Fri    129
+
+B. SYNTHETIC DEMO DATA (invented; patterns are generator assumptions)
+Rows: 72,480  Employees: 120  Dates: 2025-01-01 to 2026-12-14
+Absent employee-days: 5,167 (7.13%)
+
+Absent days by category:
+leave_category
+Sick Leave                   1334
+Earned Leave                 1266
+Casual Leave                  780
+Pooja / Festival Vacation     565
+Other Leave                   274
+Personal Leave                260
+Unpaid Leave                  230
+Emergency Leave               181
+Unapproved Absence            139
+Reason Not Recorded           138

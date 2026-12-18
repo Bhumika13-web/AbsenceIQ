@@ -1,0 +1,25 @@
+# Light and dark themes. The app follows the computer's setting unless changed in the sidebar.
+[theme.light]
+primaryColor = "#0b2e59"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f3f6"
+textColor = "#1f2937"
+borderColor = "#dfe3ea"
+
+[theme.dark]
+primaryColor = "#6fa8f0"
+backgroundColor = "#0e1420"
+secondaryBackgroundColor = "#161e2d"
+textColor = "#e3e8f0"
+borderColor = "#26324a"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "127.0.0.1"
+headless = true
+maxUploadSize = 200
+
+[client]
+toolbarMode = "minimal"
