@@ -4,6 +4,15 @@ Internship demonstration project. A Streamlit HR dashboard that detects who is a
 reports the leave reason **recorded by HR**, plus a scikit-learn pipeline compared on real public and
 synthetic data.
 
+## Live demo
+
+**https://absenceiq.streamlit.app/**
+
+The online demo runs on **synthetic data only** (120 invented employees). It is not Tata Motors data and describes no
+real person. **Do not upload company or employee files to the online demo**: uploads there are processed on a
+third-party server. To analyse real data, run the app on the computer that holds it (see "Using your own data" below).
+If the page says the app has gone to sleep, click "Yes, get this app back up" and wait a minute.
+
 ## Read this first: what is real and what is not
 
 | Data | What it is | Used for |
@@ -121,11 +130,12 @@ working days (2.5 million employee-days) to keep a laptop responsive; analyse on
 
 ### Classified data: keep it on the laptop
 
-* The app runs only on the local machine (`127.0.0.1`) and makes **no outside network calls** (usage statistics off). There is no login.
+* When run locally, the app listens only on the local machine (`127.0.0.1`) and makes **no outside network calls** (usage statistics off). There is no login.
   Uploaded files live in memory for the browser session; no uploaded data is written to disk and nothing is sent anywhere.
 * The model trained on an upload is also in memory only and disappears with the session. Only the synthetic-data
   model (`models/absenteeism_model.pkl`) is saved.
-* Do not deploy this to Streamlit Community Cloud or any public host with real data.
+* Do not deploy this to Streamlit Community Cloud or any public host with real data, and never upload real files to the
+  public demo. Only a copy running on the laptop that holds the file is safe for it.
 * The bundled data (`data/`, `sample_uploads/`) is public or synthetic, so the whole folder is safe to carry.
 
 ### Carrying the project to another laptop
@@ -174,7 +184,7 @@ python -m src.data_preprocessing   # data/processed_data.csv
 python -m src.eda                  # reports/eda_summary.txt + reports/figures/
 python -m src.train_model          # models/absenteeism_model.pkl + reports/model_evaluation.txt
 python -m src.make_samples   # sample_uploads/ (only if you regenerate the synthetic data)
-python -m pytest -q                # 51 tests, including every dashboard page and the upload flow
+python -m pytest -q                # 52 tests, including every dashboard page and the upload flow
 ```
 
 If the saved model was made with a different scikit-learn version, the app retrains it automatically.
@@ -207,7 +217,8 @@ Tables export to CSV and Excel.
 ## Deployment
 
 * **Local demo:** commands above.
-* **Streamlit Community Cloud:** only with synthetic data. Never with real employee data.
+* **Streamlit Community Cloud:** the public demo is at https://absenceiq.streamlit.app/ and uses synthetic data only. Never deploy it, or upload
+  files to it, with real employee data. Pushing a change to the `main` branch redeploys it automatically.
 * **Internal server:** change `address` in `.streamlit/config.toml` and put the app behind your company's
   authentication/reverse proxy, with IT approval. Streamlit has no built-in login.
 
