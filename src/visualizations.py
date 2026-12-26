@@ -122,3 +122,28 @@ def forecast_chart(history: pd.DataFrame, forecast: pd.DataFrame, headcount: int
                        name="Forecast", line=dict(color=T["accent"], width=2, dash="dash"), marker=dict(size=7))
     figure.update_yaxes(gridcolor=T["grid"], rangemode="tozero", title="Employees absent")
     return _style(figure, f"Absent employees: last {len(recent)} working days and forecast", 420)
+
+
+CLUSTER_COLORS = {"Present": "#2a78d6", "Absent: approved": "#1baf7a", "Absent: not approved": "#e34948",
+                  "Absent: approval pending": "#eda100"}
+
+
+def cluster_columns(table: pd.DataFrame, title: str, percent: bool = False, unit: str = "Employees"):
+    """Clustered column chart: one group of columns per department, one column per attendance cluster.
+
+    `table` has one row per department and one column per cluster (counts). With percent=True each group shows
+    its share of that department's rows, so a big department does not dwarf a small one.
+    """
+    data = table.copy()
+    if percent:
+        data = 100 * data.div(data.sum(axis=1).replace(0, 1), axis=0)
+    long = data.reset_index().melt(id_vars=data.index.name or "department", var_name="cluster", value_name="value")
+    x = long.columns[0]
+    figure = px.bar(long, x=x, y="value", color="cluster", barmode="group", color_discrete_map=CLUSTER_COLORS,
+                    category_orders={"cluster": list(CLUSTER_COLORS)}, text="value",
+                    labels={x: "", "value": "Share of employees (%)" if percent else unit, "cluster": ""})
+    figure.update_traces(texttemplate="%{y:.1f}%" if percent else "%{y:,}", textposition="outside", cliponaxis=False)
+    figure.update_yaxes(gridcolor=T["grid"], rangemode="tozero")
+    figure = _style(figure, title, 470)
+    figure.update_layout(legend=dict(orientation="h", yanchor="top", y=-0.22, x=0), margin=dict(l=10, r=10, t=55, b=70))
+    return figure
