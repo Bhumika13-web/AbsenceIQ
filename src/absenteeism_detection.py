@@ -23,6 +23,39 @@ def absence_bucket(register: pd.DataFrame) -> pd.Series:
     return bucket
 
 
+# One simple grouping of every employee-day: here, or away with / without approval.
+CLUSTERS = ["Present", "Absent: approved", "Absent: not approved", "Absent: approval pending"]
+_CLUSTER_OF_BUCKET = {"Approved Leave": "Absent: approved", "Unapproved Absence": "Absent: not approved",
+                      "Reason Not Recorded": "Absent: not approved", "Approval Pending": "Absent: approval pending"}
+
+
+def attendance_cluster(register: pd.DataFrame) -> pd.Series:
+    """Present / approved absence / not-approved absence / approval pending, for every row.
+
+    "Not approved" covers refused approval, Unapproved Absence and Reason Not Recorded: in all three HR holds no
+    approved leave for the day. "Approval pending" is kept apart because the decision has not been made yet.
+    """
+    cluster = absence_bucket(register).map(_CLUSTER_OF_BUCKET)
+    return cluster.fillna("Present").astype(pd.CategoricalDtype(CLUSTERS))
+
+
+def with_cluster(register: pd.DataFrame) -> pd.DataFrame:
+    """The register with an attendance_cluster column (returned unchanged if it already has one)."""
+    if "attendance_cluster" in register.columns:
+        return register
+    frame = register.copy()
+    frame["attendance_cluster"] = attendance_cluster(frame)
+    return frame
+
+
+def cluster_table(register: pd.DataFrame, by: str = "department") -> pd.DataFrame:
+    """Rows per `by` (department by default), one column per cluster. For one date the counts are employees."""
+    cluster = register["attendance_cluster"] if "attendance_cluster" in register.columns \
+        else attendance_cluster(register)
+    table = pd.crosstab(register[by], cluster).reindex(columns=CLUSTERS, fill_value=0)
+    return table.rename_axis(by)
+
+
 def summary(register: pd.DataFrame) -> dict:
     """Headline counts. For one date these are employees; for a range, employee-days."""
     bucket = absence_bucket(register)
@@ -35,7 +68,7 @@ def summary(register: pd.DataFrame) -> dict:
 
 
 def filter_register(register, start=None, end=None, employee_id="", departments=None,
-                    categories=None, statuses=None) -> pd.DataFrame:
+                    categories=None, statuses=None, clusters=None) -> pd.DataFrame:
     mask = pd.Series(True, index=register.index)
     if start is not None:
         mask &= register["date"] >= pd.Timestamp(start)
@@ -49,6 +82,9 @@ def filter_register(register, start=None, end=None, employee_id="", departments=
         mask &= register["leave_category"].isin(categories)
     if statuses:
         mask &= register["attendance_status"].isin(statuses)
+    if clusters:
+        mask &= (register["attendance_cluster"] if "attendance_cluster" in register.columns
+                 else attendance_cluster(register)).isin(clusters)
     return register[mask]
 
 
