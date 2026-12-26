@@ -184,7 +184,7 @@ python -m src.data_preprocessing   # data/processed_data.csv
 python -m src.eda                  # reports/eda_summary.txt + reports/figures/
 python -m src.train_model          # models/absenteeism_model.pkl + reports/model_evaluation.txt
 python -m src.make_samples   # sample_uploads/ (only if you regenerate the synthetic data)
-python -m pytest -q                # 52 tests, including every dashboard page and the upload flow
+python -m pytest -q                # 55 tests, including every dashboard page and the upload flow
 ```
 
 If the saved model was made with a different scikit-learn version, the app retrains it automatically.
@@ -200,7 +200,7 @@ Only load `.pkl` files you created yourself.
 
 ## Dashboard pages
 
-Overview (snapshot KPIs) - Data Import - Leave Analytics (7+ category cards, pie, department bar, monthly line,
+Overview (snapshot KPIs, and an **Attendance clusters** tab: clustered columns of Present / Absent approved / Absent not approved / Approval pending by department) - Data Import - Leave Analytics (7+ category cards, pie, department bar, monthly line,
 weekday heatmap, department comparison) - Leave Reason Classification (employees, % of absences,
 department and monthly breakdown) - Leave Balance (SL/CL/PL used vs yearly limits, April-March leave year) - Forecast - Employee Search - Date-wise Report (filters: date, employee ID,
 department, leave category, attendance status) - Kaggle Data Insights - Model Performance.
@@ -211,6 +211,9 @@ Tables export to CSV and Excel.
 ## Definitions
 
 * Absent = Approved + Unapproved + Reason Not Recorded + Approval Pending (so the cards add up).
+* **Attendance cluster** (column `attendance_cluster`): every employee-day is in exactly one of *Present*, *Absent: approved*
+  (authorised leave), *Absent: not approved* (approval refused, Unapproved Absence, or Reason Not Recorded) or
+  *Absent: approval pending* (kept apart because no decision has been made yet).
 * Absence rate = absent employee-days / scheduled employee-days. Calendar: Mon-Sat worked (Sunday off) with the four national days closed; both are settings for uploaded leave records.
 * "Employees" per category count distinct people; one person can appear in several categories.
 
