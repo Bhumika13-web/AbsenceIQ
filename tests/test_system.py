@@ -387,3 +387,36 @@ def test_theme_css_and_chart_modes():
     assert viz.T["main"] != viz._MODES["light"]["main"]
     viz.set_mode("light")
     assert viz.T["main"] == viz._MODES["light"]["main"]
+
+
+def test_attendance_cluster_groups_every_row_once(register):
+    from src import absenteeism_detection as detect
+    cluster = detect.attendance_cluster(register)
+    assert cluster.notna().all() and set(cluster.astype(str)) <= set(detect.CLUSTERS)
+    present = register["attendance_status"] == "Present"
+    assert (cluster[present].astype(str) == "Present").all()
+    s = detect.summary(register)
+    counts = cluster.value_counts()
+    assert counts["Present"] == s["present"]
+    assert counts["Absent: approved"] == s["Approved Leave"]
+    assert counts["Absent: not approved"] == s["Unapproved Absence"] + s["Reason Not Recorded"]
+    assert counts["Absent: approval pending"] == s["Approval Pending"]
+    assert counts.sum() == len(register)
+
+
+def test_cluster_table_and_filter(register):
+    from src import absenteeism_detection as detect
+    frame = detect.with_cluster(register)
+    assert detect.with_cluster(frame) is frame
+    grid = detect.cluster_table(frame)
+    assert list(grid.columns) == detect.CLUSTERS and int(grid.to_numpy().sum()) == len(frame)
+    only = detect.filter_register(frame, clusters=["Absent: not approved"])
+    assert set(only["attendance_cluster"].astype(str)) == {"Absent: not approved"}
+
+
+def test_cluster_chart_builds(register):
+    from src import absenteeism_detection as detect, visualizations as viz
+    grid = detect.cluster_table(detect.with_cluster(register))
+    for percent in (False, True):
+        figure = viz.cluster_columns(grid, "t", percent)
+        assert len(figure.data) == 4 and figure.layout.barmode == "group"
