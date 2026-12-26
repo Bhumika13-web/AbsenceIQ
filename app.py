@@ -36,7 +36,7 @@ def md_escape(text) -> str:
 
 @st.cache_data
 def demo_register():
-    return load_attendance()
+    return detect.with_cluster(load_attendance())
 
 
 @st.cache_data
@@ -77,7 +77,7 @@ def chart(figure):
 
 
 LABELS = {"employee_id": "Employee ID", "employee_name": "Employee", "leave_category": "Leave category",
-          "attendance_status": "Status", "approval_status": "Approval", "recorded_reason": "Recorded reason",
+          "attendance_status": "Status", "attendance_cluster": "Cluster", "approval_status": "Approval", "recorded_reason": "Recorded reason",
           "leave_start_date": "Leave start", "leave_end_date": "Leave end", "leave_duration_days": "Days",
           "absence_days": "Absence days", "percent_of_absences": "% of absences",
           "absence_rate_pct": "Absence rate %", "availability_pct": "Availability %",
@@ -89,6 +89,10 @@ DATE_COLUMNS = ["date", "leave_start_date", "leave_end_date"]
 
 
 def table(frame):
+    if {"attendance_status", "attendance_cluster"} <= set(frame.columns):   # show the cluster next to the status
+        columns = [c for c in frame.columns if c != "attendance_cluster"]
+        columns.insert(columns.index("attendance_status") + 1, "attendance_cluster")
+        frame = frame[columns]
     config = {}
     for column in frame.columns:
         if not isinstance(column, str):
@@ -288,7 +292,8 @@ if page == "Overview":
           ("Approval pending", s["Approval Pending"],
            {**change(s["Approval Pending"], before("Approval Pending"), previous, inverse=None),
             "help": "Leave recorded but not yet approved."})])
-    who, trends = st.tabs([":material/groups: Who is absent", ":material/show_chart: Period trends"])
+    who, clusters, trends = st.tabs([":material/groups: Who is absent", ":material/stacked_bar_chart: Attendance clusters",
+                                     ":material/show_chart: Period trends"])
     with who:
         absent_now = detect.absences(snapshot)[["employee_id", "employee_name", "department", "leave_category",
                                                 "approval_status"]]
@@ -301,6 +306,28 @@ if page == "Overview":
             st.caption(f"{len(shown)} of {len(absent_now)} absent employees shown.")
             table(shown)
             downloads(shown, f"absent_{day}", key="overview")
+    with clusters:
+        st.caption("Every employee is in one cluster: **present**, **absent with approved leave** (authorised), "
+                   "**absent without approval** (refused, unapproved, or no reason recorded) or **absent with approval "
+                   "still pending**.")
+        view, shown_as = st.columns(2)
+        scope = view.segmented_control("Show", ["Snapshot date", "Analysis period"], default="Snapshot date",
+                                       key="cluster_scope")
+        percent = shown_as.segmented_control("As", ["Number", "Share (%)"], default="Number",
+                                             key="cluster_as") == "Share (%)"
+        rows, unit, label = ((snapshot, "Employees", f"{day:%d %b %Y}") if scope != "Analysis period" else
+                             (in_period, "Employee-days", f"{start:%d %b %Y} to {end:%d %b %Y}"))
+        grid = detect.cluster_table(rows)
+        total = grid.sum()
+        cards = st.columns(4)
+        for card, name in zip(cards, detect.CLUSTERS):
+            card.metric(name, f"{int(total[name]):,}", border=True,
+                        help=f"{unit.lower()} in this cluster, {label}. Share: {100 * total[name] / max(total.sum(), 1):.1f}%")
+        chart(viz.cluster_columns(grid, f"Attendance clusters by department ({label})", percent, unit))
+        grid_view = grid.copy()
+        grid_view["Total"] = grid_view.sum(axis=1)
+        table(grid_view.reset_index())
+        downloads(grid_view.reset_index(), f"attendance_clusters_{label.replace(' ', '_')}", key="clusters")
     with trends:
         p = detect.summary(in_period)
         st.caption(f"{start:%d %b %Y} to {end:%d %b %Y}: {p['absent']:,} absent employee-days out of "
@@ -463,7 +490,8 @@ elif page == "Employee Search":
 
     fields = {"Employee ID": person["employee_id"], "Employee Name": person["employee_name"],
               "Department": person["department"] if record is None else record["department"]}
-    labels = [("Attendance Status", "attendance_status"), ("Leave Category", "leave_category"),
+    labels = [("Attendance Status", "attendance_status"), ("Attendance Cluster", "attendance_cluster"),
+              ("Leave Category", "leave_category"),
               ("Leave Start Date", "leave_start_date"), ("Leave End Date", "leave_end_date"),
               ("Leave Duration (working days)", "leave_duration_days"),
               ("Recorded Leave Reason", "recorded_reason"), ("Approval Status", "approval_status")]
@@ -488,7 +516,9 @@ elif page == "Date-wise Report":
         day = c1.date_input("Date", last, min_value=first, max_value=last)
         employee = c2.text_input("Employee ID contains")
         status = c3.multiselect("Attendance status", ["Present", "Absent"], placeholder="All")
-        categories = st.multiselect("Leave category", LEAVE_CATEGORIES, placeholder="All")
+        c4, c5 = st.columns(2)
+        categories = c4.multiselect("Leave category", LEAVE_CATEGORIES, placeholder="All")
+        cluster_pick = c5.multiselect("Attendance cluster", detect.CLUSTERS, placeholder="All")
     whole_day = detect.filter_register(scoped, start=day, end=day)
     if whole_day.empty:
         st.info("No attendance was recorded on this date (weekly off, holiday or no data).")
@@ -498,7 +528,8 @@ elif page == "Date-wise Report":
           ("Absenteeism", f"{s['rate']:.1f}%"), ("On Approved Leave", s["Approved Leave"]),
           ("Unapproved Absence", s["Unapproved Absence"]),
           ("Reason Not Recorded", s["Reason Not Recorded"]), ("Approval Pending", s["Approval Pending"])])
-    report = detect.filter_register(whole_day, employee_id=employee, categories=categories, statuses=status)
+    report = detect.filter_register(whole_day, employee_id=employee, categories=categories, statuses=status,
+                                    clusters=cluster_pick)
     st.caption(f"{len(report)} of {len(whole_day)} rows shown. Cards cover the whole date and departments selected.")
     table(report)
     downloads(report, f"attendance_{day}", {"Category summary": detect.category_summary(report)})
@@ -669,7 +700,8 @@ elif page == "Data Import":
                     result = train_model.run_experiment(built, holidays)
                 except ValueError as error:
                     model_error = str(error)
-            st.session_state["imported"] = {"register": built, "report": report, "filename": upload.name,
+            st.session_state["imported"] = {"register": detect.with_cluster(built), "report": report,
+                                            "filename": upload.name,
                                             "model": result, "model_error": model_error}
             st.rerun()
         except ValueError as error:
